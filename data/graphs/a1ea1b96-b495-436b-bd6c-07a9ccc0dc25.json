@@ -1,0 +1,22 @@
+{
+  "graph_id": "a1ea1b96-b495-436b-bd6c-07a9ccc0dc25",
+  "nodes": [
+    {
+      "id": "c6dfe83d-5b7a-40f4-80c4-e42ca24d37f8",
+      "name": "ZhangHuaPing",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c92fceb8-d315-418c-ad85-29e6a2d5c0a9",
+      "name": "ZhangBaoHua",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    }
+  ],
+  "edges": []
+}

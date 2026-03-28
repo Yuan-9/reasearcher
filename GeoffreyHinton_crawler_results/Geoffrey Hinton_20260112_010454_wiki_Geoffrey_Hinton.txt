@@ -1,0 +1,5 @@
+Source: https://es.wikipedia.org/wiki/Geoffrey_Hinton
+Processed: 2026-01-12T01:04:54.983947
+Total Time: 84.73s
+--------------------------------------------------
+Geoffrey Hinton is associated with Wikimedia Commons and Wikidata. He has a page on Wikipedia where a book can be created, downloaded as a PDF, and printed.

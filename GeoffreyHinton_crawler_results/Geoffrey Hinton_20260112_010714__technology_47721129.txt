@@ -1,0 +1,5 @@
+Source: https://www.bbc.com/news/technology-47721129
+Processed: 2026-01-12T01:07:14.617553
+Total Time: 18.61s
+--------------------------------------------------
+British-Canadian AI expert Geoffrey Hinton wins Turing Award on 27 March 2019. He is known as the 'godfather of deep learning'. Hinton, who resides in Canada, shares the Turing Award with Yoshua Bengio and Yann LeCun. They are proponents of deep learning, a popular form of AI. Hinton and his colleagues have been instrumental in the development of deep learning, which is now a critical component of computing. This approach is used in various products, including smart speakers and Facebook, and is considered promising for self-driving cars and other futuristic technologies.

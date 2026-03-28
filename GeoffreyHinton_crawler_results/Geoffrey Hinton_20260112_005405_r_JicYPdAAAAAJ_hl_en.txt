@@ -1,0 +1,5 @@
+Source: https://scholar.google.com/citations?user=JicYPdAAAAAJ&hl=en
+Processed: 2026-01-12T00:54:05.219169
+Total Time: 64.63s
+--------------------------------------------------
+Geoffrey Hinton is an Emeritus Professor of Computer Science at the University of Toronto. He has a verified email at cs.toronto.edu and a homepage at http://www.cs.toronto.edu/~hinton. His research interests include machine learning, psychology, artificial intelligence, cognitive science, and computer science. Hinton has authored numerous articles and has been cited extensively. Some of his notable publications include 'Imagenet classification with deep convolutional neural networks' (2012), 'Deep learning' (2015), 'Visualizing data using t-SNE' (2008), and 'Learning internal representations by error-propagation' (1986).

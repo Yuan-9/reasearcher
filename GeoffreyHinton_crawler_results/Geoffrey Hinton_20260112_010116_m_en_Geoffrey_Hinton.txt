@@ -1,0 +1,5 @@
+Source: https://wikimili.com/en/Geoffrey_Hinton
+Processed: 2026-01-12T01:01:16.644058
+Total Time: 35.13s
+--------------------------------------------------
+Geoffrey Hinton has received several awards including the Rumelhart Prize in 2001, Turing Award in 2018, Dickson Prize in 2021, Princess of Asturias Award in 2022, Nobel Prize in Physics in 2024, VinFuture Prize in 2024, and Queen Elizabeth Prize for Engineering in 2025. He is known for his work in applications of backpropagation, Boltzmann machine, restricted Boltzmann machine, deep learning, deep belief network, knowledge distillation, capsule neural networks, mixture of experts, product of experts, time delay neural network, t-SNE, AlexNet, and dropout. Geoffrey Hinton is the son of H. E. Hinton and has relatives including Colin Clark, George Boole, Mary Everest Boole, George Everest, and Joan Hinton. He was born on December 6, 1947, in London, England, UK. He has an education background from King's College, Cambridge (BA) and the University of Edinburgh (PhD).

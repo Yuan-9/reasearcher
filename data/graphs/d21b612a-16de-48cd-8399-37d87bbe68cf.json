@@ -1,0 +1,345 @@
+{
+  "graph_id": "d21b612a-16de-48cd-8399-37d87bbe68cf",
+  "nodes": [
+    {
+      "id": "04e7456a-3ede-477f-ae00-79ce6923c731",
+      "name": "Geoffrey Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "30da2964-0767-48c9-85c1-48e05e47875d",
+      "name": "citizenship",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "0222f550-7bf2-49a6-b460-da8922ec0c3d",
+      "name": "H. E. Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "b3254db3-44a5-48d2-b9c6-b7ecd8906ebb",
+      "name": "Google",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "6d32734e-c87e-46fb-95ab-ed6397bb37e9",
+      "name": "artificial intelligence",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e582b320-59bf-4dfe-bb26-90253ec99550",
+      "name": "He",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "1cbe495f-85c2-4bbe-842b-8e432ebdef49",
+      "name": "Albert Einstein",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "304f6f4a-c587-42cb-bd49-938221f9ef72",
+      "name": "Niels Bohr",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "03d46102-8d6e-48a9-a2ca-de58a42f3be0",
+      "name": "Enrico Fermi",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a0a52cf4-b9b1-4033-b868-59c7792b5aa8",
+      "name": "Nobel Prize in Physics",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "841e7e7e-17a4-46b0-bb7f-04724b018076",
+      "name": "professor emeritus",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "afd61d15-8594-4866-acb6-cf9842e131ac",
+      "name": "University of Toronto",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c28f1978-5fb7-4759-98f3-1cc4905e5459",
+      "name": "Princeton University",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "bf52c3ee-a7ed-496f-b4c7-e1d5864945f5",
+      "name": "John Hopfield",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "7dcdd057-d7f9-49ab-b841-2fc246a7a433",
+      "name": "artificial neural networks",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "abf694a8-0972-493c-ada1-d45928cd367d",
+      "name": "helping computers learn",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "da9cc839-9a8b-411a-a9e4-3cb73c349905",
+      "name": "scientist",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "2ba4febb-e5ab-46eb-890f-8d8f397d4d39",
+      "name": "artificial neural network",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "de9836f8-8b49-4708-b7ff-72112c098064",
+      "name": "British-Canadian professor",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "ccfef4c8-32a7-493a-a3e5-fb8191e00dfe",
+      "name": "risks",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "8a1a913e-e6d3-4a3a-8cbc-e82884d76a50",
+      "name": "concerns",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "77a497d6-7316-407c-8a9b-a4176002a7c6",
+      "name": "Royal Swedish Academy of Sciences",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "b0545d17-e401-4436-a67d-9fdb0013faac",
+      "name": "competition",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e4b7d770-1847-4788-8c2a-489a71a7a722",
+      "name": "Microsoft",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "be35ee8b-c445-46b0-8067-b74c26061265",
+      "name": "Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "80bca828-9e2b-44cc-92c7-bf9eb722cbab",
+      "name": "wonderful",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "27901ec0-0c8a-4554-90fe-fdd630dbfaf8",
+      "name": "healthcare",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "1714c492-98ae-414e-9441-7dbe13ea650a",
+      "name": "negative consequences",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5a9de318-e2c3-465c-942c-8ac506287423",
+      "name": "threat",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "3911a672-90ce-4ed8-bb93-53bba21cdfb4",
+      "name": "foundational discoveries and inventions in machine learning with artificial neural networks",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "d69d4098-7da1-47fd-b1a8-53b1cc6d3fa3",
+      "name": "Boltzmann machine",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "9778ca5f-eeff-461d-bfc8-e33ac240ce1b",
+      "source": "b3254db3-44a5-48d2-b9c6-b7ecd8906ebb",
+      "target": "6d32734e-c87e-46fb-95ab-ed6397bb37e9",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.5615608096122742,
+        "sentence": "Geoffrey Hinton, the winner of the Nobel Prize in Physics, resigned from his position at Google and warned about the dangers of artificial intelligence for humanity."
+      }
+    },
+    {
+      "id": "8ba07cbc-ec57-4760-bc64-07e91f367aae",
+      "source": "e582b320-59bf-4dfe-bb26-90253ec99550",
+      "target": "304f6f4a-c587-42cb-bd49-938221f9ef72",
+      "relationship": "related_context",
+      "properties": {
+        "confidence": 0.7981255054473877,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "5653d085-2010-4da8-97c5-b95e7ec2584e",
+      "source": "e582b320-59bf-4dfe-bb26-90253ec99550",
+      "target": "1cbe495f-85c2-4bbe-842b-8e432ebdef49",
+      "relationship": "hyponym_of",
+      "properties": {
+        "confidence": 0.9478902816772461,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "1914ff26-9da5-4659-a72f-91490c004ffb",
+      "source": "304f6f4a-c587-42cb-bd49-938221f9ef72",
+      "target": "03d46102-8d6e-48a9-a2ca-de58a42f3be0",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9685688018798828,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "99b13860-e0ae-4d96-859e-326310e29b3f",
+      "source": "1cbe495f-85c2-4bbe-842b-8e432ebdef49",
+      "target": "304f6f4a-c587-42cb-bd49-938221f9ef72",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9685688018798828,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "9d195503-4071-4664-ad5d-33b3a77bb2c7",
+      "source": "1cbe495f-85c2-4bbe-842b-8e432ebdef49",
+      "target": "03d46102-8d6e-48a9-a2ca-de58a42f3be0",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9685688018798828,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "8b1e6264-0682-4d5e-9016-41589baae51b",
+      "source": "03d46102-8d6e-48a9-a2ca-de58a42f3be0",
+      "target": "a0a52cf4-b9b1-4033-b868-59c7792b5aa8",
+      "relationship": "co_operate",
+      "properties": {
+        "confidence": 0.8963457942008972,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "d68bd748-f5cc-4003-9496-8a3883157b8b",
+      "source": "841e7e7e-17a4-46b0-bb7f-04724b018076",
+      "target": "afd61d15-8594-4866-acb6-cf9842e131ac",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.6776925921440125,
+        "sentence": "At 76 years old, the professor emeritus of the University of Toronto (Canada) was awarded the prize along with the professor of Princeton University (United States), John Hopfield, for their 'fundamental discoveries and inventions that enable machine learning with artificial neural networks'."
+      }
+    },
+    {
+      "id": "e277f1d2-3f02-473b-adf2-cf7d3895c899",
+      "source": "c28f1978-5fb7-4759-98f3-1cc4905e5459",
+      "target": "bf52c3ee-a7ed-496f-b4c7-e1d5864945f5",
+      "relationship": "cite",
+      "properties": {
+        "confidence": 0.8590977787971497,
+        "sentence": "At 76 years old, the professor emeritus of the University of Toronto (Canada) was awarded the prize along with the professor of Princeton University (United States), John Hopfield, for their 'fundamental discoveries and inventions that enable machine learning with artificial neural networks'."
+      }
+    }
+  ]
+}

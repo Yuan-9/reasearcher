@@ -1,0 +1,5 @@
+Source: https://de.wikipedia.org/wiki/Geoffrey_Hinton
+Processed: 2026-01-12T01:06:23.524762
+Total Time: 87.88s
+--------------------------------------------------
+Geoffrey Hinton is a researcher known for his work in artificial intelligence and machine learning. He is associated with various projects and has contributed to the field of neural networks. Hinton has been involved in significant publications and collaborations.

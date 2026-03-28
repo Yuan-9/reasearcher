@@ -1,0 +1,22 @@
+{
+  "id": "2b1d72c8-0134-4f65-8de4-dab6faee582c",
+  "type": "从持久化文章抽取",
+  "input": "D:\\JiangXue\\projects\\reasearcher\\crawler_results",
+  "status": "运行中",
+  "created_at": "2026-01-12T22:30:49.122485",
+  "graph_id": null,
+  "params": {
+    "articles_dir": "D:\\JiangXue\\projects\\reasearcher\\crawler_results"
+  },
+  "processing_time": null,
+  "error_message": null,
+  "crawl_stage": "抽取",
+  "current_round": null,
+  "urls_processed": 0,
+  "urls_pending": 0,
+  "articles_processed": 4,
+  "articles_pending": 64,
+  "average_url_time": 0.0,
+  "average_article_time": 42.89146661758423,
+  "estimated_time_remaining": 2745.0538635253906
+}

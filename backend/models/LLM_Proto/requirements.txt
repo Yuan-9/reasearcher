@@ -1,0 +1,26 @@
+# LLM_Proto模型依赖项
+
+# 基础依赖
+numpy>=1.21.0
+torch>=1.9.0
+transformers>=4.20.0
+
+# 异步支持
+aiohttp>=3.8.0
+
+# 数据处理
+pandas>=1.3.0
+
+# 测试框架
+pytest>=6.2.0
+pytest-asyncio>=0.18.0
+
+# 可选：用于与VolcEngine API交互
+# 请根据实际需求安装以下包
+# volcengine>=1.0.0
+# dashscope>=1.0.0
+
+# 注意：
+# 1. LLM_Proto依赖于Waydown和HCRP模型，请确保这两个模型已正确安装
+# 2. 如果使用真实API，需要安装相应的API客户端库
+# 3. 具体版本可能因您的Python环境而异

@@ -1,0 +1,46 @@
+{
+  "graph_id": "26a85a0f-ef55-4162-814e-a594e47209a6",
+  "nodes": [
+    {
+      "id": "21b8ee2a-c3f9-4394-a622-8310a9ca9253",
+      "name": "张华平",
+      "category": "人物",
+      "properties": {}
+    },
+    {
+      "id": "40ac1e7f-86c8-4582-a1a6-329bd625fc10",
+      "name": "机器学习",
+      "category": "领域",
+      "properties": {}
+    },
+    {
+      "id": "5ab759f3-9270-4ea2-b4ae-3a4017842c98",
+      "name": "深度学习",
+      "category": "领域",
+      "properties": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "ec3ad5f6-c863-4145-b152-0aab1cca326f",
+      "source": "21b8ee2a-c3f9-4394-a622-8310a9ca9253",
+      "target": "40ac1e7f-86c8-4582-a1a6-329bd625fc10",
+      "relationship": "研究",
+      "properties": {}
+    },
+    {
+      "id": "71a63559-4fbd-4e9e-87a1-2d349b8d24dc",
+      "source": "21b8ee2a-c3f9-4394-a622-8310a9ca9253",
+      "target": "5ab759f3-9270-4ea2-b4ae-3a4017842c98",
+      "relationship": "研究",
+      "properties": {}
+    },
+    {
+      "id": "029d1a0c-c55d-4b50-b8ec-eb2593bc18aa",
+      "source": "5ab759f3-9270-4ea2-b4ae-3a4017842c98",
+      "target": "40ac1e7f-86c8-4582-a1a6-329bd625fc10",
+      "relationship": "属于",
+      "properties": {}
+    }
+  ]
+}

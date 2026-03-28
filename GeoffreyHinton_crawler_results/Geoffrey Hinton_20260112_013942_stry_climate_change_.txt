@@ -1,0 +1,5 @@
+Source: https://fortune.com/2025/03/05/cuspai-hinton-lecun-google-deepmind-ai-foundation-models-chemistry-climate-change/
+Processed: 2026-01-12T01:39:42.135911
+Total Time: 22.63s
+--------------------------------------------------
+CuspAI, a UK startup founded in Cambridge, England, aims to use AI to discover new chemicals and materials. The company has appointed Geoffrey Hinton, a former Google AI researcher and Nobel Prize winner, and Yann LeCun, a chief AI scientist at Meta, to its scientific advisory board. Both Hinton and LeCun are known as 'godfathers' of AI and co-recipients of the 2018 Turing Award. CuspAI is also working with Kristin Persson, a materials science researcher at the University of California Berkeley, and Verity Harding, a former Google DeepMind head of public policy. The company has hired talent from Google DeepMind and is collaborating with Meta's Fundamental AI Research and the Georgia Institute of Technology on a research project called OpenDAC. CuspAI's goal is to build AI 'foundation models' for chemistry, allowing researchers to specify material properties in plain English and receive a chemical recipe for creating the material.

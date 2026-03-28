@@ -1,0 +1,5 @@
+Source: https://www.aisfoundation.ai/about/hinton
+Processed: 2026-01-12T01:32:05.527288
+Total Time: 21.58s
+--------------------------------------------------
+Geoffrey Hinton is the Director of the Hinton Lectures™ Nominating Committee Member. He is a 2024 Nobel Laureate in Physics and a pioneering figure in artificial intelligence. Hinton is renowned for his foundational contributions to deep learning and neural networks. He was awarded the Nobel Prize in Physics with John J. Hopfield for foundational discoveries and inventions in artificial neural networks, including the Boltzmann machine. In 2018, he received the A.M. Turing Award alongside Yoshua Bengio and Yann LeCun for conceptual and engineering breakthroughs in deep neural networks. Hinton is a Professor Emeritus at the University of Toronto, a former Vice President and Engineering Fellow at Google, and a co-founder of the AI Safety Foundation. The AI Safety Foundation aims to increase awareness and scientific understanding of AI catastrophic risks, advancing education and research for a safer future. The AISF presents the Hinton Lectures™, an annual lecture series by leading AI safety experts.

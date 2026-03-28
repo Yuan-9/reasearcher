@@ -1,0 +1,5 @@
+Source: https://gl.wikipedia.org/wiki/Geoffrey_Hinton
+Processed: 2026-01-12T01:20:23.011349
+Total Time: 91.45s
+--------------------------------------------------
+Geoffrey Hinton is associated with Wikimedia Commons and Wikidata.

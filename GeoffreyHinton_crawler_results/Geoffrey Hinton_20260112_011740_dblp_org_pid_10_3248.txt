@@ -1,0 +1,1492 @@
+Source: https://dblp.org/pid/10/3248
+Processed: 2026-01-12T01:17:40.140533
+Total Time: 138.97s
+--------------------------------------------------
+* _temporarily not available_
+
+[[+]](https://dblp.org/pid/10/3248.html)[[–]](https://dblp.org/pid/10/3248.html)
+## 2010 – 2019
+[![FAQ](https://dblp.org/img/faq-mark.dark.12x12.png)](https://dblp.org/faq/)
+**see FAQ**
+  * [What is the meaning of the colors in the publication lists?](https://dblp.org/faq/1474790)
+
+![](https://dblp.org/img/waiting.anim.gif)
+  * 2025
+  * ![](https://dblp.org/img/n.png)
+[i55]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2501.17805)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2501.17805)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2501-17805.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2501.17805)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2501.17805)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2501-17805.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2501-17805.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2501-17805.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2501-17805.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2501-17805.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2501-17805.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2501-17805.xml)
+_dblp key:_
+      * journals/corr/abs-2501-17805
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=International+AI+Safety+Report.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=International+AI+Safety+Report.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=International+AI+Safety+Report.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=International+AI+Safety+Report.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=International+AI+Safety+Report.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=International+AI+Safety+Report.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2501.17805)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22International+AI+Safety+Report.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2501.17805)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22International+AI+Safety+Report.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2501.17805)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2501.17805&title=%22International+AI+Safety+Report.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2501.17805)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2501.17805&title=%22International+AI+Safety+Report.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2501-17805>
+[Yoshua Bengio](https://dblp.org/pid/56/953.html), [Sören Mindermann](https://dblp.org/pid/211/7976.html), [Daniel Privitera](https://dblp.org/pid/394/7259.html), [Tamay Besiroglu](https://dblp.org/pid/263/2597.html), [Rishi Bommasani](https://dblp.org/pid/245/8673.html), [Stephen Casper](https://dblp.org/pid/255/5295.html), [Yejin Choi](https://dblp.org/pid/89/579-1.html), [Philip Fox](https://dblp.org/pid/398/3376.html), [Ben Garfinkel](https://dblp.org/pid/198/1210.html), [Danielle Goldfarb](https://dblp.org/pid/394/7132.html), [Hoda Heidari](https://dblp.org/pid/07/9377.html), [Anson Ho](https://dblp.org/pid/173/7750.html), [Sayash Kapoor](https://dblp.org/pid/215/5563.html), [Leila Khalatbari](https://dblp.org/pid/222/2845.html), [Shayne Longpre](https://dblp.org/pid/190/7024.html), [Sam Manning](https://dblp.org/pid/342/8127.html), [Vasilios Mavroudis](https://dblp.org/pid/154/8074.html), [Mantas Mazeika](https://dblp.org/pid/215/4447.html), [Julian Michael](https://dblp.org/pid/185/0981.html), [Jessica Newman](https://dblp.org/pid/322/9127.html), [Kwan Yee Ng](https://dblp.org/pid/359/6675.html), [Chinasa T. Okolo](https://dblp.org/pid/280/0665.html)![](https://dblp.org/img/orcid-mark.12x12.png), [Inioluwa Deborah Raji](https://dblp.org/pid/228/7919.html), [Girish Sastry](https://dblp.org/pid/203/8538.html), [Elizabeth Seger](https://dblp.org/pid/263/1969.html), [Theodora Skeadas](https://dblp.org/pid/394/7274.html), [Tobin South](https://dblp.org/pid/242/4852.html), [Emma Strubell](https://dblp.org/pid/153/2253.html), [Florian Tramèr](https://dblp.org/pid/158/7224.html), [Lucia Velasco](https://dblp.org/pid/395/0942.html), [Nicole Wheeler](https://dblp.org/pid/398/3991.html), [Daron Acemoglu](https://dblp.org/pid/20/34.html), [Olubayo Adekanmbi](https://dblp.org/pid/261/9528.html), [David Dalrymple](https://dblp.org/pid/27/7791.html), [Thomas G. Dietterich](https://dblp.org/pid/d/TGDietterich.html), [Edward W. Felten](https://dblp.org/pid/f/EdwardWFelten.html), [Pascale Fung](https://dblp.org/pid/29/4187.html), [Pierre-Olivier Gourinchas](https://dblp.org/pid/394/7353.html), [Fredrik Heintz](https://dblp.org/pid/86/6319.html), Geoffrey E. Hinton, [Nick R. Jennings](https://dblp.org/pid/j/NicholasRJennings.html), [Andreas Krause](https://dblp.org/pid/87/1831-1.html), [Susan Leavy](https://dblp.org/pid/222/0043.html)![](https://dblp.org/img/orcid-mark.12x12.png), [Percy Liang](https://dblp.org/pid/04/1701.html), [Teresa Ludermir](https://dblp.org/pid/394/7103.html), [Vidushi Marda](https://dblp.org/pid/245/0105.html), [Helen Margetts](https://dblp.org/pid/394/7471.html), [John A. McDermid](https://dblp.org/pid/04/1777.html), [Jane Munga](https://dblp.org/pid/398/4192.html), [Arvind Narayanan](https://dblp.org/pid/08/3080.html), [Alondra Nelson](https://dblp.org/pid/215/6696.html)![](https://dblp.org/img/orcid-mark.12x12.png), [Clara Neppel](https://dblp.org/pid/398/3884.html), [Alice Oh](https://dblp.org/pid/50/7562.html), [Gopal Ramchurn](https://dblp.org/pid/75/530.html), [Stuart Russell](https://dblp.org/pid/r/SJRussell.html), [Marietje Schaake](https://dblp.org/pid/394/7601.html), [Bernhard Schölkopf](https://dblp.org/pid/97/119.html), [Dawn Song](https://dblp.org/pid/s/DXSong.html), [Alvaro Soto](https://dblp.org/pid/25/3682.html), [Lee Tiedrich](https://dblp.org/pid/394/7826.html), [Gaël Varoquaux](https://dblp.org/pid/36/7585.html), [Andrew Yao](https://dblp.org/pid/95/3965.html), [Ya-Qin Zhang](https://dblp.org/pid/09/2187.html), [Fahad Albalawi](https://dblp.org/pid/192/3188.html), [Marwan Alserkal](https://dblp.org/pid/398/2873.html), [Olubunmi Ajala](https://dblp.org/pid/394/2006.html), [Guillaume Avrin](https://dblp.org/pid/202/3678.html), [Christian Busch](https://dblp.org/pid/55/10496.html), [André Carlos Ponce de Leon Ferreira de Carvalho](https://dblp.org/pid/c/ACPLFdCarvalho.html), [Bronwyn Fox](https://dblp.org/pid/166/3355.html), [Amandeep Singh Gill](https://dblp.org/pid/398/3944.html), [Ahmet Halit Hatip](https://dblp.org/pid/398/4325.html), [Juha Heikkilä](https://dblp.org/pid/235/9233.html), [Gill Jolly](https://dblp.org/pid/49/8956.html), [Ziv Katzir](https://dblp.org/pid/183/4157.html), [Hiroaki Kitano](https://dblp.org/pid/71/1622.html), [Antonio Krüger](https://dblp.org/pid/k/AntonioKruger.html), [Chris Johnson](https://dblp.org/pid/57/1159.html), [Saif M. Khan](https://dblp.org/pid/398/4813.html), [Kyoung Mu Lee](https://dblp.org/pid/17/4029.html), [Dominic Vincent Ligot](https://dblp.org/pid/398/3592.html), [Oleksii Molchanovskyi](https://dblp.org/pid/235/6461.html), [Andrea Monti](https://dblp.org/pid/97/900.html), [Nusu Mwamanzi](https://dblp.org/pid/398/4747.html), [Mona Nemer](https://dblp.org/pid/398/4317.html), [Nuria Oliver](https://dblp.org/pid/o/NuriaOliver.html), [José Ramón López Portillo](https://dblp.org/pid/398/3339.html), [Balaraman Ravindran](https://dblp.org/pid/69/2281.html), [Raquel Pezoa Rivera](https://dblp.org/pid/398/4883.html), [Hammam Riza](https://dblp.org/pid/74/11440.html), [Crystal Rugege](https://dblp.org/pid/398/3365.html), [Ciarán Seoighe](https://dblp.org/pid/398/4326.html), [Jerry Sheehan](https://dblp.org/pid/138/9792.html), [Haroon Sheikh](https://dblp.org/pid/347/8193.html), [Denise Wong](https://dblp.org/pid/151/9381.html), [Yi Zeng](https://dblp.org/pid/75/148-5.html):  
+International AI Safety Report. [CoRR abs/2501.17805](https://dblp.org/db/journals/corr/corr2501.html#abs-2501-17805) (2025)
+  * ![](https://dblp.org/img/n.png)
+[i54]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2510.13653)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2510.13653)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2510-13653.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2510.13653)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2510.13653)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2510-13653.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2510-13653.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2510-13653.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2510-13653.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2510-13653.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2510-13653.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2510-13653.xml)
+_dblp key:_
+      * journals/corr/abs-2510-13653
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2510.13653)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2510.13653)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2510.13653)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2510.13653&title=%22International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2510.13653)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2510.13653&title=%22International+AI+Safety+Report+2025%3A+First+Key+Update%3A+Capabilities+and+Risk+Implications.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2510-13653>
+[Yoshua Bengio](https://dblp.org/pid/56/953.html), [Stephen Clare](https://dblp.org/pid/408/0306.html), [Carina Prunkl](https://dblp.org/pid/256/5084.html), [Shalaleh Rismani](https://dblp.org/pid/188/3269.html), [Maksym Andriushchenko](https://dblp.org/pid/200/8865.html), [Ben Bucknall](https://dblp.org/pid/361/0440.html), [Philip Fox](https://dblp.org/pid/398/3376.html), [Tiancheng Hu](https://dblp.org/pid/195/8059.html), [Cameron Jones](https://dblp.org/pid/299/8264.html), [Sam Manning](https://dblp.org/pid/342/8127.html), [Nestor Maslej](https://dblp.org/pid/320/0239.html), [Vasilios Mavroudis](https://dblp.org/pid/154/8074.html), [Conor McGlynn](https://dblp.org/pid/408/0040.html), [Malcolm Murray](https://dblp.org/pid/399/7370.html)![](https://dblp.org/img/orcid-mark.12x12.png), [Charlotte Stix](https://dblp.org/pid/263/2555.html), [Lucia Velasco](https://dblp.org/pid/395/0942.html), [Nicole Wheeler](https://dblp.org/pid/398/3991.html), [Daniel Privitera](https://dblp.org/pid/394/7259.html), [Sören Mindermann](https://dblp.org/pid/211/7976.html), [Daron Acemoglu](https://dblp.org/pid/20/34.html), [Thomas G. Dietterich](https://dblp.org/pid/d/TGDietterich.html), [Fredrik Heintz](https://dblp.org/pid/86/6319.html), Geoffrey E. Hinton, [Nicholas R. Jennings](https://dblp.org/pid/j/NicholasRJennings.html), [Susan Leavy](https://dblp.org/pid/222/0043.html), [Teresa Ludermir](https://dblp.org/pid/394/7103.html), [Vidushi Marda](https://dblp.org/pid/245/0105.html), [Helen Margetts](https://dblp.org/pid/394/7471.html), [John A. McDermid](https://dblp.org/pid/04/1777.html), [Jane Munga](https://dblp.org/pid/398/4192.html), [Arvind Narayanan](https://dblp.org/pid/08/3080.html), [Alondra Nelson](https://dblp.org/pid/215/6696.html), [Clara Neppel](https://dblp.org/pid/398/3884.html), [Gopal Ramchurn](https://dblp.org/pid/75/530.html), [Stuart Russell](https://dblp.org/pid/r/SJRussell.html), [Marietje Schaake](https://dblp.org/pid/394/7601.html), [Bernhard Schölkopf](https://dblp.org/pid/97/119.html), [Alavaro Soto](https://dblp.org/pid/419/8124.html), [Lee Tiedrich](https://dblp.org/pid/394/7826.html), [Gaël Varoquaux](https://dblp.org/pid/36/7585.html), [Andrew Yao](https://dblp.org/pid/95/3965.html), [Yan-Ning Zhang](https://dblp.org/pid/14/6655.html), [Leandro Aguirre](https://dblp.org/pid/419/8589.html), [Olubunmi Ajala](https://dblp.org/pid/394/2006.html), [Fahad Albalawi Noora AlMalek](https://dblp.org/pid/419/8411.html), [Christian Busch](https://dblp.org/pid/55/10496.html), [André C. P. L. F. de Carvalho](https://dblp.org/pid/c/ACPLFdCarvalho.html), [Jonathan Collas](https://dblp.org/pid/419/8430.html), [Amandeep Gill](https://dblp.org/pid/408/4271.html), [Ahmet Halit Hatip](https://dblp.org/pid/398/4325.html), [Juha Heikkilä](https://dblp.org/pid/235/9233.html), [Chris Johnson](https://dblp.org/pid/57/1159.html), [Gill Jolly](https://dblp.org/pid/49/8956.html), [Ziv Katzir](https://dblp.org/pid/183/4157.html), [Mary Kerema](https://dblp.org/pid/419/7919.html), [Hiroaki Kitano](https://dblp.org/pid/71/1622.html), [Antonio Krüger](https://dblp.org/pid/k/AntonioKruger.html), [Aoife McLysaght](https://dblp.org/pid/61/5739.html), [Oleksii Molchanovskyi](https://dblp.org/pid/235/6461.html), [Andrea Monti](https://dblp.org/pid/97/900.html), [Kyoung Mu Lee](https://dblp.org/pid/17/4029.html), [Mona Nemer](https://dblp.org/pid/398/4317.html), [Nuria Oliver](https://dblp.org/pid/o/NuriaOliver.html), [Raquel Pezoa Rivera](https://dblp.org/pid/398/4883.html), [Audrey Plonk](https://dblp.org/pid/419/8190.html), [José Ramón López Portillo](https://dblp.org/pid/398/3339.html), [Balaraman Ravindran](https://dblp.org/pid/69/2281.html), [Hammam Riza](https://dblp.org/pid/74/11440.html), [Crystal Rugege](https://dblp.org/pid/398/3365.html), [Haroon Sheikh](https://dblp.org/pid/347/8193.html), [Denise Wong](https://dblp.org/pid/151/9381.html), [Yi Zeng](https://dblp.org/pid/75/148-5.html), [Liming Zhu](https://dblp.org/pid/419/8082.html):  
+International AI Safety Report 2025: First Key Update: Capabilities and Risk Implications. [CoRR abs/2510.13653](https://dblp.org/db/journals/corr/corr2510.html#abs-2510-13653) (2025)
+  * 2023
+  * ![](https://dblp.org/img/n.png)
+[j70]
+    * [![](https://dblp.org/img/paper.dark.hollow.16x16.png)](https://doi.org/10.1162/neco_a_01557)
+**view**
+      * [![](https://dblp.org/img/paper.dark.16x16.png)electronic edition via DOI](https://doi.org/10.1162/neco_a_01557)
+      * [![](https://dblp.org/img/paper-unpaywall.dark.16x16.png)unpaywalled version](https://unpaywall.org/10.1162%2FNECO_A_01557)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/neco/Hinton23.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.1162%2FNECO_A_01557)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.1162%2FNECO_A_01557)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/neco/Hinton23.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/neco/Hinton23.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/neco/Hinton23.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/neco/Hinton23.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/neco/Hinton23.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/neco/Hinton23.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/neco/Hinton23.xml)
+_dblp key:_
+      * journals/neco/Hinton23
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.1162%2FNECO_A_01557)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1162%2Fneco_a_01557)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1162%2Fneco_a_01557)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.1162%2Fneco_a_01557&title=%22How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.1162%2Fneco_a_01557)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.1162%2Fneco_a_01557&title=%22How+to+Represent+Part-Whole+Hierarchies+in+a+Neural+Network.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/neco/Hinton23>
+Geoffrey E. Hinton:  
+How to Represent Part-Whole Hierarchies in a Neural Network. [Neural Comput. 35(3)](https://dblp.org/db/journals/neco/neco35.html#Hinton23): 413-452 (2023)
+  * ![](https://dblp.org/img/n.png)
+[c165]
+    * [![](https://dblp.org/img/paper.dark.hollow.16x16.png)](https://doi.org/10.1109/ICCV51070.2023.00090)
+**view**
+      * [![](https://dblp.org/img/paper.dark.16x16.png)electronic edition via DOI](https://doi.org/10.1109/ICCV51070.2023.00090)
+      * [![](https://dblp.org/img/paper-unpaywall.dark.16x16.png)unpaywalled version](https://unpaywall.org/10.1109%2FICCV51070.2023.00090)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/conf/iccv/ChenLSHF23.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.1109%2FICCV51070.2023.00090)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.1109%2FICCV51070.2023.00090)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/iccv/ChenLSHF23.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/iccv/ChenLSHF23.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/iccv/ChenLSHF23.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/iccv/ChenLSHF23.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/iccv/ChenLSHF23.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/iccv/ChenLSHF23.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/iccv/ChenLSHF23.xml)
+_dblp key:_
+      * conf/iccv/ChenLSHF23
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.1109%2FICCV51070.2023.00090)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1109%2FICCV51070.2023.00090)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1109%2FICCV51070.2023.00090)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.1109%2FICCV51070.2023.00090&title=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.1109%2FICCV51070.2023.00090)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.1109%2FICCV51070.2023.00090&title=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/iccv/ChenLSHF23>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Lala Li](https://dblp.org/pid/49/7563.html), [Saurabh Saxena](https://dblp.org/pid/15/8791.html), Geoffrey E. Hinton, [David J. Fleet](https://dblp.org/pid/07/2099.html):  
+A Generalist Framework for Panoptic Segmentation of Images and Videos. [ICCV 2023](https://dblp.org/db/conf/iccv/iccv2023.html#ChenLSHF23): 909-919
+  * ![](https://dblp.org/img/n.png)
+[c164]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://openreview.net/forum?id=3itjR9QxFw)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ openreview.net (open access)](https://openreview.net/forum?id=3itjR9QxFw)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/iclr/ChenZH23.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/iclr/ChenZH23.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/iclr/ChenZH23.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/iclr/ChenZH23.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/iclr/ChenZH23.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/iclr/ChenZH23.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/iclr/ChenZH23.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/iclr/ChenZH23.xml)
+_dblp key:_
+      * conf/iclr/ChenZH23
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D3itjR9QxFw)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D3itjR9QxFw)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D3itjR9QxFw&title=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D3itjR9QxFw)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D3itjR9QxFw&title=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/iclr/ChenZH23>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Ruixiang Zhang](https://dblp.org/pid/20/9860.html), Geoffrey E. Hinton:  
+Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning. [ICLR 2023](https://dblp.org/db/conf/iclr/iclr2023.html#ChenZH23)
+  * ![](https://dblp.org/img/n.png)
+[c163]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://openreview.net/forum?id=JxpBP1JM15-)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ openreview.net (open access)](https://openreview.net/forum?id=JxpBP1JM15-)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/iclr/RenKLH23.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/iclr/RenKLH23.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/iclr/RenKLH23.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/iclr/RenKLH23.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/iclr/RenKLH23.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/iclr/RenKLH23.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/iclr/RenKLH23.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/iclr/RenKLH23.xml)
+_dblp key:_
+      * conf/iclr/RenKLH23
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Scaling+Forward+Gradient+With+Local+Losses.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Scaling+Forward+Gradient+With+Local+Losses.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DJxpBP1JM15-)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Scaling+Forward+Gradient+With+Local+Losses.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DJxpBP1JM15-)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DJxpBP1JM15-&title=%22Scaling+Forward+Gradient+With+Local+Losses.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DJxpBP1JM15-)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DJxpBP1JM15-&title=%22Scaling+Forward+Gradient+With+Local+Losses.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/iclr/RenKLH23>
+[Mengye Ren](https://dblp.org/pid/163/1952.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Renjie Liao](https://dblp.org/pid/08/8180.html), Geoffrey E. Hinton:  
+Scaling Forward Gradient With Local Losses. [ICLR 2023](https://dblp.org/db/conf/iclr/iclr2023.html#RenKLH23)
+  * ![](https://dblp.org/img/n.png)
+[i53]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2310.17688)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2310.17688)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2310-17688.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2310.17688)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2310.17688)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2310-17688.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2310-17688.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2310-17688.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2310-17688.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2310-17688.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2310-17688.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2310-17688.xml)
+_dblp key:_
+      * journals/corr/abs-2310-17688
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Managing+AI+Risks+in+an+Era+of+Rapid+Progress.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Managing+AI+Risks+in+an+Era+of+Rapid+Progress.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Managing+AI+Risks+in+an+Era+of+Rapid+Progress.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Managing+AI+Risks+in+an+Era+of+Rapid+Progress.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Managing+AI+Risks+in+an+Era+of+Rapid+Progress.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Managing+AI+Risks+in+an+Era+of+Rapid+Progress.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2310.17688)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Managing+AI+Risks+in+an+Era+of+Rapid+Progress.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2310.17688)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Managing+AI+Risks+in+an+Era+of+Rapid+Progress.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2310.17688)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2310.17688&title=%22Managing+AI+Risks+in+an+Era+of+Rapid+Progress.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2310.17688)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2310.17688&title=%22Managing+AI+Risks+in+an+Era+of+Rapid+Progress.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2310-17688>
+[Yoshua Bengio](https://dblp.org/pid/56/953.html), Geoffrey E. Hinton, [Andrew Yao](https://dblp.org/pid/95/3965.html), [Dawn Song](https://dblp.org/pid/s/DXSong.html), [Pieter Abbeel](https://dblp.org/pid/a/PieterAbbeel.html), [Yuval Noah Harari](https://dblp.org/pid/359/6382.html), [Ya-Qin Zhang](https://dblp.org/pid/09/2187.html), [Lan Xue](https://dblp.org/pid/89/1397.html), [Shai Shalev-Shwartz](https://dblp.org/pid/95/2750.html), [Gillian K. Hadfield](https://dblp.org/pid/218/5466.html), [Jeff Clune](https://dblp.org/pid/49/2799.html), [Tegan Maharaj](https://dblp.org/pid/182/2285.html), [Frank Hutter](https://dblp.org/pid/89/5383.html), [Atilim Günes Baydin](https://dblp.org/pid/37/3258.html), [Sheila A. McIlraith](https://dblp.org/pid/66/3221.html), [Qiqi Gao](https://dblp.org/pid/246/1505.html), [Ashwin Acharya](https://dblp.org/pid/20/10596.html), [David Krueger](https://dblp.org/pid/142/2741.html), [Anca D. Dragan](https://dblp.org/pid/31/9969.html), [Philip H. S. Torr](https://dblp.org/pid/t/PhilipHSTorr.html), [Stuart Russell](https://dblp.org/pid/r/SJRussell.html), [Daniel Kahneman](https://dblp.org/pid/359/5850.html), [Jan Brauner](https://dblp.org/pid/271/0265.html), [Sören Mindermann](https://dblp.org/pid/211/7976.html):  
+Managing AI Risks in an Era of Rapid Progress. [CoRR abs/2310.17688](https://dblp.org/db/journals/corr/corr2310.html#abs-2310-17688) (2023)
+  * 2022
+  * ![](https://dblp.org/img/n.png)
+[c162]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.18653/v1/2022.emnlp-main.661)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.18653/v1/2022.emnlp-main.661)
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ aclanthology.org (open access)](https://aclanthology.org/2022.emnlp-main.661)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.18653%2FV1%2F2022.EMNLP-MAIN.661)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.18653%2FV1%2F2022.EMNLP-MAIN.661)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/emnlp/ClarkGCPH022.xml)
+_dblp key:_
+      * conf/emnlp/ClarkGCPH022
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.18653%2FV1%2F2022.EMNLP-MAIN.661)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Meta-Learning+Fast+Weight+Language+Models.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.661)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Meta-Learning+Fast+Weight+Language+Models.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.661)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.661&title=%22Meta-Learning+Fast+Weight+Language+Models.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.661)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.661&title=%22Meta-Learning+Fast+Weight+Language+Models.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/emnlp/ClarkGCPH022>
+[Kevin Clark](https://dblp.org/pid/78/6661.html), [Kelvin Guu](https://dblp.org/pid/164/5838.html), [Ming-Wei Chang](https://dblp.org/pid/69/4618.html), [Panupong Pasupat](https://dblp.org/pid/124/9178.html), Geoffrey E. Hinton, [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html):  
+Meta-Learning Fast Weight Language Models. [EMNLP 2022](https://dblp.org/db/conf/emnlp/emnlp2022.html#ClarkGCPH022): 9751-9757
+  * ![](https://dblp.org/img/n.png)
+[c161]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://openreview.net/forum?id=e42KbIw6Wb)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ openreview.net (open access)](https://openreview.net/forum?id=e42KbIw6Wb)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/iclr/ChenSLFH22.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/iclr/ChenSLFH22.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/iclr/ChenSLFH22.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/iclr/ChenSLFH22.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/iclr/ChenSLFH22.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/iclr/ChenSLFH22.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/iclr/ChenSLFH22.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/iclr/ChenSLFH22.xml)
+_dblp key:_
+      * conf/iclr/ChenSLFH22
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3De42KbIw6Wb)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3De42KbIw6Wb)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3De42KbIw6Wb&title=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3De42KbIw6Wb)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3De42KbIw6Wb&title=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/iclr/ChenSLFH22>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Saurabh Saxena](https://dblp.org/pid/15/8791.html), [Lala Li](https://dblp.org/pid/49/7563.html), [David J. Fleet](https://dblp.org/pid/07/2099.html), Geoffrey E. Hinton:  
+Pix2seq: A Language Modeling Framework for Object Detection. [ICLR 2022](https://dblp.org/db/conf/iclr/iclr2022.html#ChenSLFH22)
+  * ![](https://dblp.org/img/n.png)
+[c160]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](http://papers.nips.cc/paper_files/paper/2022/hash/cb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ nips.cc (open access)](http://papers.nips.cc/paper_files/paper/2022/hash/cb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/nips/0007SLLFH22.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/nips/0007SLLFH22.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/nips/0007SLLFH22.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/nips/0007SLLFH22.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/nips/0007SLLFH22.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/nips/0007SLLFH22.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/nips/0007SLLFH22.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/nips/0007SLLFH22.xml)
+_dblp key:_
+      * conf/nips/0007SLLFH22
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28A+Unified+Sequence+Interface+for+Vision+Tasks.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22+at+%23dblp%0Ahttp%3A%2F%2Fpapers.nips.cc%2Fpaper_files%2Fpaper%2F2022%2Fhash%2Fcb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22+at+%23dblp%0Ahttp%3A%2F%2Fpapers.nips.cc%2Fpaper_files%2Fpaper%2F2022%2Fhash%2Fcb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=http%3A%2F%2Fpapers.nips.cc%2Fpaper_files%2Fpaper%2F2022%2Fhash%2Fcb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html&title=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=http%3A%2F%2Fpapers.nips.cc%2Fpaper_files%2Fpaper%2F2022%2Fhash%2Fcb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fpapers.nips.cc%2Fpaper_files%2Fpaper%2F2022%2Fhash%2Fcb0f9020c00fc52a9f6c9dbfacc6ac58-Abstract-Conference.html&title=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/nips/0007SLLFH22>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Saurabh Saxena](https://dblp.org/pid/15/8791.html), [Lala Li](https://dblp.org/pid/49/7563.html), [Tsung-Yi Lin](https://dblp.org/pid/47/8105.html), [David J. Fleet](https://dblp.org/pid/07/2099.html), Geoffrey E. Hinton:  
+A Unified Sequence Interface for Vision Tasks. [NeurIPS 2022](https://dblp.org/db/conf/nips/neurips2022.html#0007SLLFH22)
+  * ![](https://dblp.org/img/n.png)
+[i52]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2205.09723)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2205.09723)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2205-09723.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2205.09723)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2205.09723)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2205-09723.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2205-09723.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2205-09723.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2205-09723.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2205-09723.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2205-09723.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2205-09723.xml)
+_dblp key:_
+      * journals/corr/abs-2205-09723
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2205.09723)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2205.09723)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2205.09723)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2205.09723&title=%22Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2205.09723)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2205.09723&title=%22Robust+and+Efficient+Medical+Imaging+with+Self-Supervision.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2205-09723>
+[Shekoofeh Azizi](https://dblp.org/pid/143/1915.html)![](https://dblp.org/img/orcid-mark.12x12.png), [Laura Culp](https://dblp.org/pid/320/7722.html), [Jan Freyberg](https://dblp.org/pid/262/3737.html), [Basil Mustafa](https://dblp.org/pid/223/4558.html), [Sebastien Baur](https://dblp.org/pid/280/3074.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Ting Chen](https://dblp.org/pid/19/1766-7.html), [Patricia MacWilliams](https://dblp.org/pid/270/0345.html), [S. Sara Mahdavi](https://dblp.org/pid/320/7735.html), [Ellery Wulczyn](https://dblp.org/pid/61/11517.html), [Boris Babenko](https://dblp.org/pid/65/2779.html), [Megan Wilson](https://dblp.org/pid/270/1815.html), [Aaron Loh](https://dblp.org/pid/271/6996.html), [Po-Hsuan Cameron Chen](https://dblp.org/pid/232/1634.html), [Yuan Liu](https://dblp.org/pid/87/2948.html), [Pinal Bavishi](https://dblp.org/pid/228/8547.html), [Scott Mayer McKinney](https://dblp.org/pid/284/0700.html), [Jim Winkens](https://dblp.org/pid/222/1966.html), [Abhijit Guha Roy](https://dblp.org/pid/165/7906.html), [Zachary Beaver](https://dblp.org/pid/283/7401.html), [Fiona Ryan](https://dblp.org/pid/283/7526.html), [Justin Krogue](https://dblp.org/pid/248/8224.html), [Mozziyar Etemadi](https://dblp.org/pid/70/432.html), [Umesh Telang](https://dblp.org/pid/284/0751.html), [Yun Liu](https://dblp.org/pid/50/2482-13.html), [Lily Peng](https://dblp.org/pid/198/1261.html), [Gregory S. Corrado](https://dblp.org/pid/05/8414.html), [Dale R. Webster](https://dblp.org/pid/205/2994.html), [David J. Fleet](https://dblp.org/pid/07/2099.html), Geoffrey E. Hinton, [Neil Houlsby](https://dblp.org/pid/91/10669.html), [Alan Karthikesalingam](https://dblp.org/pid/205/1826.html), [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), [Vivek Natarajan](https://dblp.org/pid/51/11047.html):  
+Robust and Efficient Medical Imaging with Self-Supervision. [CoRR abs/2205.09723](https://dblp.org/db/journals/corr/corr2205.html#abs-2205-09723) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i51]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2206.07669)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2206.07669)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2206-07669.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2206.07669)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2206.07669)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2206-07669.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2206-07669.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2206-07669.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2206-07669.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2206-07669.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2206-07669.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2206-07669.xml)
+_dblp key:_
+      * journals/corr/abs-2206-07669
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=A+Unified+Sequence+Interface+for+Vision+Tasks.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2206.07669)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2206.07669)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2206.07669)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2206.07669&title=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2206.07669)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2206.07669&title=%22A+Unified+Sequence+Interface+for+Vision+Tasks.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2206-07669>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Saurabh Saxena](https://dblp.org/pid/15/8791.html), [Lala Li](https://dblp.org/pid/49/7563.html), [Tsung-Yi Lin](https://dblp.org/pid/47/8105.html), [David J. Fleet](https://dblp.org/pid/07/2099.html), Geoffrey E. Hinton:  
+A Unified Sequence Interface for Vision Tasks. [CoRR abs/2206.07669](https://dblp.org/db/journals/corr/corr2206.html#abs-2206-07669) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i50]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2208.04202)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2208.04202)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2208-04202.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2208.04202)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2208.04202)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2208-04202.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2208-04202.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2208-04202.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2208-04202.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2208-04202.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2208-04202.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2208-04202.xml)
+_dblp key:_
+      * journals/corr/abs-2208-04202
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2208.04202)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2208.04202)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2208.04202)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2208.04202&title=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2208.04202)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2208.04202&title=%22Analog+Bits%3A+Generating+Discrete+Data+using+Diffusion+Models+with+Self-Conditioning.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2208-04202>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Ruixiang Zhang](https://dblp.org/pid/20/9860.html), Geoffrey E. Hinton:  
+Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning. [CoRR abs/2208.04202](https://dblp.org/db/journals/corr/corr2208.html#abs-2208-04202) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i49]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2210.03310)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2210.03310)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2210-03310.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2210.03310)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2210.03310)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2210-03310.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2210-03310.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2210-03310.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2210-03310.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2210-03310.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2210-03310.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2210-03310.xml)
+_dblp key:_
+      * journals/corr/abs-2210-03310
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Scaling+Forward+Gradient+With+Local+Losses.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2210.03310)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Scaling+Forward+Gradient+With+Local+Losses.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.03310)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Scaling+Forward+Gradient+With+Local+Losses.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.03310)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.03310&title=%22Scaling+Forward+Gradient+With+Local+Losses.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.03310)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.03310&title=%22Scaling+Forward+Gradient+With+Local+Losses.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2210-03310>
+[Mengye Ren](https://dblp.org/pid/163/1952.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Renjie Liao](https://dblp.org/pid/08/8180.html), Geoffrey E. Hinton:  
+Scaling Forward Gradient With Local Losses. [CoRR abs/2210.03310](https://dblp.org/db/journals/corr/corr2210.html#abs-2210-03310) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i48]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2210.06366)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2210.06366)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2210-06366.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2210.06366)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2210.06366)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2210-06366.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2210-06366.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2210-06366.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2210-06366.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2210-06366.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2210-06366.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2210-06366.xml)
+_dblp key:_
+      * journals/corr/abs-2210-06366
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2210.06366)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.06366)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.06366)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.06366&title=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.06366)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.06366&title=%22A+Generalist+Framework+for+Panoptic+Segmentation+of+Images+and+Videos.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2210-06366>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Lala Li](https://dblp.org/pid/49/7563.html), [Saurabh Saxena](https://dblp.org/pid/15/8791.html), Geoffrey E. Hinton, [David J. Fleet](https://dblp.org/pid/07/2099.html):  
+A Generalist Framework for Panoptic Segmentation of Images and Videos. [CoRR abs/2210.06366](https://dblp.org/db/journals/corr/corr2210.html#abs-2210-06366) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i47]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2210.10318)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2210.10318)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2210-10318.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2210.10318)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2210.10318)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2210-10318.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2210-10318.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2210-10318.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2210-10318.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2210-10318.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2210-10318.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2210-10318.xml)
+_dblp key:_
+      * journals/corr/abs-2210-10318
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Gaussian-Bernoulli+RBMs+Without+Tears.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Gaussian-Bernoulli+RBMs+Without+Tears.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Gaussian-Bernoulli+RBMs+Without+Tears.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Gaussian-Bernoulli+RBMs+Without+Tears.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Gaussian-Bernoulli+RBMs+Without+Tears.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Gaussian-Bernoulli+RBMs+Without+Tears.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2210.10318)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Gaussian-Bernoulli+RBMs+Without+Tears.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.10318)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Gaussian-Bernoulli+RBMs+Without+Tears.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.10318)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.10318&title=%22Gaussian-Bernoulli+RBMs+Without+Tears.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.10318)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2210.10318&title=%22Gaussian-Bernoulli+RBMs+Without+Tears.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2210-10318>
+[Renjie Liao](https://dblp.org/pid/08/8180.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Mengye Ren](https://dblp.org/pid/163/1952.html), [David J. Fleet](https://dblp.org/pid/07/2099.html), Geoffrey E. Hinton:  
+Gaussian-Bernoulli RBMs Without Tears. [CoRR abs/2210.10318](https://dblp.org/db/journals/corr/corr2210.html#abs-2210-10318) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i46]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2211.16564)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2211.16564)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2211-16564.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2211.16564)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2211.16564)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2211-16564.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2211-16564.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2211-16564.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2211-16564.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2211-16564.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2211-16564.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2211-16564.xml)
+_dblp key:_
+      * journals/corr/abs-2211-16564
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2211.16564)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2211.16564)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2211.16564)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2211.16564&title=%22Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2211.16564)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2211.16564&title=%22Testing+GLOM%27s+ability+to+infer+wholes+from+ambiguous+parts.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2211-16564>
+[Laura Culp](https://dblp.org/pid/320/7722.html), [Sara Sabour](https://dblp.org/pid/172/1315.html), Geoffrey E. Hinton:  
+Testing GLOM's ability to infer wholes from ambiguous parts. [CoRR abs/2211.16564](https://dblp.org/db/journals/corr/corr2211.html#abs-2211-16564) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i45]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2212.02475)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2212.02475)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2212-02475.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2212.02475)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2212.02475)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2212-02475.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2212-02475.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2212-02475.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2212-02475.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2212-02475.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2212-02475.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2212-02475.xml)
+_dblp key:_
+      * journals/corr/abs-2212-02475
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Meta-Learning+Fast+Weight+Language+Models.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2212.02475)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Meta-Learning+Fast+Weight+Language+Models.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.02475)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Meta-Learning+Fast+Weight+Language+Models.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.02475)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.02475&title=%22Meta-Learning+Fast+Weight+Language+Models.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.02475)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.02475&title=%22Meta-Learning+Fast+Weight+Language+Models.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2212-02475>
+[Kevin Clark](https://dblp.org/pid/78/6661.html), [Kelvin Guu](https://dblp.org/pid/164/5838.html), [Ming-Wei Chang](https://dblp.org/pid/69/4618.html), [Panupong Pasupat](https://dblp.org/pid/124/9178.html), Geoffrey E. Hinton, [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html):  
+Meta-Learning Fast Weight Language Models. [CoRR abs/2212.02475](https://dblp.org/db/journals/corr/corr2212.html#abs-2212-02475) (2022)
+  * ![](https://dblp.org/img/n.png)
+[i44]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://doi.org/10.48550/arXiv.2212.13345)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition via DOI (open access)](https://doi.org/10.48550/arXiv.2212.13345)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2212-13345.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.48550%2FARXIV.2212.13345)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.48550%2FARXIV.2212.13345)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2212-13345.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2212-13345.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2212-13345.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2212-13345.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2212-13345.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2212-13345.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2212-13345.xml)
+_dblp key:_
+      * journals/corr/abs-2212-13345
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.48550%2FARXIV.2212.13345)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.13345)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.13345)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.13345&title=%22The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.13345)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.48550%2FarXiv.2212.13345&title=%22The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2212-13345>
+Geoffrey E. Hinton:  
+The Forward-Forward Algorithm: Some Preliminary Investigations. [CoRR abs/2212.13345](https://dblp.org/db/journals/corr/corr2212.html#abs-2212-13345) (2022)
+  * 2021
+  * ![](https://dblp.org/img/n.png)
+[j69]
+    * [![](https://dblp.org/img/paper.dark.hollow.16x16.png)](https://doi.org/10.1145/3448250)
+**view**
+      * [![](https://dblp.org/img/paper.dark.16x16.png)electronic edition via DOI](https://doi.org/10.1145/3448250)
+      * [![](https://dblp.org/img/paper-unpaywall.dark.16x16.png)unpaywalled version](https://unpaywall.org/10.1145%2F3448250)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/cacm/BengioLH21.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.1145%2F3448250)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.1145%2F3448250)[![Wikidata](https://dblp.org/img/wikidata.dark.16x16.png)](https://www.wikidata.org/entity/Q115188607)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/cacm/BengioLH21.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/cacm/BengioLH21.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/cacm/BengioLH21.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/cacm/BengioLH21.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/cacm/BengioLH21.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/cacm/BengioLH21.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/cacm/BengioLH21.xml)
+_dblp key:_
+      * journals/cacm/BengioLH21
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Deep+learning+for+AI.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Deep+learning+for+AI.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Deep+learning+for+AI.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Deep+learning+for+AI.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Deep+learning+for+AI.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Deep+learning+for+AI.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.1145%2F3448250)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Deep+learning+for+AI.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3448250)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Deep+learning+for+AI.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3448250)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.1145%2F3448250&title=%22Deep+learning+for+AI.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.1145%2F3448250)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.1145%2F3448250&title=%22Deep+learning+for+AI.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/cacm/BengioLH21>
+[Yoshua Bengio](https://dblp.org/pid/56/953.html), [Yann LeCun](https://dblp.org/pid/l/YannLeCun.html), Geoffrey E. Hinton:  
+Deep learning for AI. [Commun. ACM 64(7)](https://dblp.org/db/journals/cacm/cacm64.html#BengioLH21): 58-65 (2021)
+  * ![](https://dblp.org/img/n.png)
+[c159]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://openreview.net/forum?id=4RbdgBh9gE)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ openreview.net (open access)](https://openreview.net/forum?id=4RbdgBh9gE)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/iclr/RaghuRKDH21.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/iclr/RaghuRKDH21.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/iclr/RaghuRKDH21.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/iclr/RaghuRKDH21.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/iclr/RaghuRKDH21.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/iclr/RaghuRKDH21.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/iclr/RaghuRKDH21.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/iclr/RaghuRKDH21.xml)
+_dblp key:_
+      * conf/iclr/RaghuRKDH21
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Teaching+with+Commentaries.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Teaching+with+Commentaries.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Teaching+with+Commentaries.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D4RbdgBh9gE)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Teaching+with+Commentaries.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D4RbdgBh9gE)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D4RbdgBh9gE&title=%22Teaching+with+Commentaries.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D4RbdgBh9gE)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3D4RbdgBh9gE&title=%22Teaching+with+Commentaries.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/iclr/RaghuRKDH21>
+[Aniruddh Raghu](https://dblp.org/pid/200/8793.html), [Maithra Raghu](https://dblp.org/pid/163/6374.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [David Duvenaud](https://dblp.org/pid/86/9380.html), Geoffrey E. Hinton:  
+Teaching with Commentaries. [ICLR 2021](https://dblp.org/db/conf/iclr/iclr2021.html#RaghuRKDH21)
+  * ![](https://dblp.org/img/n.png)
+[c158]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](http://proceedings.mlr.press/v139/sabour21a.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ mlr.press (open access)](http://proceedings.mlr.press/v139/sabour21a.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/icml/SabourTYHF21.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/icml/SabourTYHF21.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/icml/SabourTYHF21.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/icml/SabourTYHF21.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/icml/SabourTYHF21.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/icml/SabourTYHF21.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/icml/SabourTYHF21.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/icml/SabourTYHF21.xml)
+_dblp key:_
+      * conf/icml/SabourTYHF21
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Unsupervised+Part+Representation+by+Flow+Capsules.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Unsupervised+Part+Representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Unsupervised+Part+Representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Unsupervised+Part+Representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Unsupervised+Part+Representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Unsupervised+Part+Representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Unsupervised+Part+Representation+by+Flow+Capsules.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Unsupervised+Part+Representation+by+Flow+Capsules.%22+at+%23dblp%0Ahttp%3A%2F%2Fproceedings.mlr.press%2Fv139%2Fsabour21a.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Unsupervised+Part+Representation+by+Flow+Capsules.%22+at+%23dblp%0Ahttp%3A%2F%2Fproceedings.mlr.press%2Fv139%2Fsabour21a.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=http%3A%2F%2Fproceedings.mlr.press%2Fv139%2Fsabour21a.html&title=%22Unsupervised+Part+Representation+by+Flow+Capsules.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=http%3A%2F%2Fproceedings.mlr.press%2Fv139%2Fsabour21a.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fproceedings.mlr.press%2Fv139%2Fsabour21a.html&title=%22Unsupervised+Part+Representation+by+Flow+Capsules.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/icml/SabourTYHF21>
+[Sara Sabour](https://dblp.org/pid/172/1315.html), [Andrea Tagliasacchi](https://dblp.org/pid/46/5514.html), [Soroosh Yazdani](https://dblp.org/pid/87/6842.html), Geoffrey E. Hinton, [David J. Fleet](https://dblp.org/pid/07/2099.html):  
+Unsupervised Part Representation by Flow Capsules. [ICML 2021](https://dblp.org/db/conf/icml/icml2021.html#SabourTYHF21): 9213-9223
+  * ![](https://dblp.org/img/n.png)
+[c157]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://proceedings.neurips.cc/paper/2021/hash/251bd0442dfcc53b5a761e050f8022b8-Abstract.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ neurips.cc (open access)](https://proceedings.neurips.cc/paper/2021/hash/251bd0442dfcc53b5a761e050f8022b8-Abstract.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/nips/AgarwalMFZLCH21.xml)
+_dblp key:_
+      * conf/nips/AgarwalMFZLCH21
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22+at+%23dblp%0Ahttps%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2F251bd0442dfcc53b5a761e050f8022b8-Abstract.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22+at+%23dblp%0Ahttps%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2F251bd0442dfcc53b5a761e050f8022b8-Abstract.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2F251bd0442dfcc53b5a761e050f8022b8-Abstract.html&title=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2F251bd0442dfcc53b5a761e050f8022b8-Abstract.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2F251bd0442dfcc53b5a761e050f8022b8-Abstract.html&title=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/nips/AgarwalMFZLCH21>
+[Rishabh Agarwal](https://dblp.org/pid/210/6453.html), [Levi Melnick](https://dblp.org/pid/260/5426.html), [Nicholas Frosst](https://dblp.org/pid/207/8270.html), [Xuezhou Zhang](https://dblp.org/pid/213/7993.html), [Benjamin J. Lengerich](https://dblp.org/pid/203/8210.html), [Rich Caruana](https://dblp.org/pid/c/RichCaruana.html), Geoffrey E. Hinton:  
+Neural Additive Models: Interpretable Machine Learning with Neural Nets. [NeurIPS 2021](https://dblp.org/db/conf/nips/neurips2021.html#AgarwalMFZLCH21): 4699-4711
+  * ![](https://dblp.org/img/n.png)
+[c156]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://proceedings.neurips.cc/paper/2021/hash/d1ee59e20ad01cedc15f5118a7626099-Abstract.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ neurips.cc (open access)](https://proceedings.neurips.cc/paper/2021/hash/d1ee59e20ad01cedc15f5118a7626099-Abstract.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/nips/SunTDSYHY21.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/nips/SunTDSYHY21.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/nips/SunTDSYHY21.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/nips/SunTDSYHY21.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/nips/SunTDSYHY21.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/nips/SunTDSYHY21.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/nips/SunTDSYHY21.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/nips/SunTDSYHY21.xml)
+_dblp key:_
+      * conf/nips/SunTDSYHY21
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.%22+at+%23dblp%0Ahttps%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2Fd1ee59e20ad01cedc15f5118a7626099-Abstract.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.%22+at+%23dblp%0Ahttps%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2Fd1ee59e20ad01cedc15f5118a7626099-Abstract.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2Fd1ee59e20ad01cedc15f5118a7626099-Abstract.html&title=%22Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2Fd1ee59e20ad01cedc15f5118a7626099-Abstract.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2021%2Fhash%2Fd1ee59e20ad01cedc15f5118a7626099-Abstract.html&title=%22Canonical+Capsules%3A+Self-Supervised+Capsules+in+Canonical+Pose.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/nips/SunTDSYHY21>
+[Weiwei Sun](https://dblp.org/pid/63/6566.html), [Andrea Tagliasacchi](https://dblp.org/pid/46/5514.html), [Boyang Deng](https://dblp.org/pid/203/8282.html), [Sara Sabour](https://dblp.org/pid/172/1315.html), [Soroosh Yazdani](https://dblp.org/pid/87/6842.html), Geoffrey E. Hinton, [Kwang Moo Yi](https://dblp.org/pid/30/5082.html):  
+Canonical Capsules: Self-Supervised Capsules in Canonical Pose. [NeurIPS 2021](https://dblp.org/db/conf/nips/neurips2021.html#SunTDSYHY21): 24993-25005
+  * ![](https://dblp.org/img/n.png)
+[i43]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2102.12627)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2102.12627)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2102-12627.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2102-12627.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2102-12627.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2102-12627.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2102-12627.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2102-12627.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2102-12627.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2102-12627.xml)
+_dblp key:_
+      * journals/corr/abs-2102-12627
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=How+to+represent+part-whole+hierarchies+in+a+neural+network.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=How+to+represent+part-whole+hierarchies+in+a+neural+network.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=How+to+represent+part-whole+hierarchies+in+a+neural+network.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=How+to+represent+part-whole+hierarchies+in+a+neural+network.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=How+to+represent+part-whole+hierarchies+in+a+neural+network.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=How+to+represent+part-whole+hierarchies+in+a+neural+network.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2102.12627)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22How+to+represent+part-whole+hierarchies+in+a+neural+network.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2102.12627)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22How+to+represent+part-whole+hierarchies+in+a+neural+network.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2102.12627)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2102.12627&title=%22How+to+represent+part-whole+hierarchies+in+a+neural+network.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2102.12627)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2102.12627&title=%22How+to+represent+part-whole+hierarchies+in+a+neural+network.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2102-12627>
+Geoffrey E. Hinton:  
+How to represent part-whole hierarchies in a neural network. [CoRR abs/2102.12627](https://dblp.org/db/journals/corr/corr2102.html#abs-2102-12627) (2021)
+  * ![](https://dblp.org/img/n.png)
+[i42]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2109.10852)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2109.10852)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2109-10852.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2109-10852.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2109-10852.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2109-10852.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2109-10852.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2109-10852.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2109-10852.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2109-10852.xml)
+_dblp key:_
+      * journals/corr/abs-2109-10852
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2109.10852)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2109.10852)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2109.10852)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2109.10852&title=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2109.10852)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2109.10852&title=%22Pix2seq%3A+A+Language+Modeling+Framework+for+Object+Detection.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2109-10852>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Saurabh Saxena](https://dblp.org/pid/15/8791.html), [Lala Li](https://dblp.org/pid/49/7563.html), [David J. Fleet](https://dblp.org/pid/07/2099.html), Geoffrey E. Hinton:  
+Pix2seq: A Language Modeling Framework for Object Detection. [CoRR abs/2109.10852](https://dblp.org/db/journals/corr/corr2109.html#abs-2109-10852) (2021)
+  * 2020
+  * ![](https://dblp.org/img/n.png)
+[c155]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://openaccess.thecvf.com/content_CVPR_2020/html/Deng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ thecvf.com (open access)](https://openaccess.thecvf.com/content_CVPR_2020/html/Deng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html)
+      * [![](https://dblp.org/img/paper.dark.16x16.png)electronic edition via DOI](https://doi.org/10.1109/CVPR42600.2020.00011)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/conf/cvpr/DengGYBHT20.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.1109%2FCVPR42600.2020.00011)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.1109%2FCVPR42600.2020.00011)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/cvpr/DengGYBHT20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/cvpr/DengGYBHT20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/cvpr/DengGYBHT20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/cvpr/DengGYBHT20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/cvpr/DengGYBHT20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/cvpr/DengGYBHT20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/cvpr/DengGYBHT20.xml)
+_dblp key:_
+      * conf/cvpr/DengGYBHT20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=CvxNet%3A+Learnable+Convex+Decomposition.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=CvxNet%3A+Learnable+Convex+Decomposition.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=CvxNet%3A+Learnable+Convex+Decomposition.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=CvxNet%3A+Learnable+Convex+Decomposition.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=CvxNet%3A+Learnable+Convex+Decomposition.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=CvxNet%3A+Learnable+Convex+Decomposition.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.1109%2FCVPR42600.2020.00011)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22CvxNet%3A+Learnable+Convex+Decomposition.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenaccess.thecvf.com%2Fcontent_CVPR_2020%2Fhtml%2FDeng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22CvxNet%3A+Learnable+Convex+Decomposition.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenaccess.thecvf.com%2Fcontent_CVPR_2020%2Fhtml%2FDeng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fopenaccess.thecvf.com%2Fcontent_CVPR_2020%2Fhtml%2FDeng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html&title=%22CvxNet%3A+Learnable+Convex+Decomposition.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fopenaccess.thecvf.com%2Fcontent_CVPR_2020%2Fhtml%2FDeng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopenaccess.thecvf.com%2Fcontent_CVPR_2020%2Fhtml%2FDeng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.html&title=%22CvxNet%3A+Learnable+Convex+Decomposition.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/cvpr/DengGYBHT20>
+[Boyang Deng](https://dblp.org/pid/203/8282.html), [Kyle Genova](https://dblp.org/pid/164/5882.html), [Soroosh Yazdani](https://dblp.org/pid/87/6842.html), [Sofien Bouaziz](https://dblp.org/pid/22/9075.html), Geoffrey E. Hinton, [Andrea Tagliasacchi](https://dblp.org/pid/46/5514.html):  
+CvxNet: Learnable Convex Decomposition. [CVPR 2020](https://dblp.org/db/conf/cvpr/cvpr2020.html#DengGYBHT20): 31-41
+  * ![](https://dblp.org/img/n.png)
+[c154]
+    * [![](https://dblp.org/img/paper.dark.hollow.16x16.png)](https://doi.org/10.1007/978-3-030-58571-6_36)
+**view**
+      * [![](https://dblp.org/img/paper.dark.16x16.png)electronic edition via DOI](https://doi.org/10.1007/978-3-030-58571-6_36)
+      * [![](https://dblp.org/img/paper-unpaywall.dark.16x16.png)unpaywalled version](https://unpaywall.org/10.1007%2F978-3-030-58571-6_36)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/conf/eccv/DengLJPH0T20.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.1007%2F978-3-030-58571-6_36)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.1007%2F978-3-030-58571-6_36)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/eccv/DengLJPH0T20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/eccv/DengLJPH0T20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/eccv/DengLJPH0T20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/eccv/DengLJPH0T20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/eccv/DengLJPH0T20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/eccv/DengLJPH0T20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/eccv/DengLJPH0T20.xml)
+_dblp key:_
+      * conf/eccv/DengLJPH0T20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=NASA+Neural+Articulated+Shape+Approximation.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=NASA+Neural+Articulated+Shape+Approximation.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=NASA+Neural+Articulated+Shape+Approximation.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=NASA+Neural+Articulated+Shape+Approximation.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=NASA+Neural+Articulated+Shape+Approximation.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=NASA+Neural+Articulated+Shape+Approximation.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.1007%2F978-3-030-58571-6_36)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22NASA+Neural+Articulated+Shape+Approximation.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-58571-6_36)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22NASA+Neural+Articulated+Shape+Approximation.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-58571-6_36)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-58571-6_36&title=%22NASA+Neural+Articulated+Shape+Approximation.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-58571-6_36)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-58571-6_36&title=%22NASA+Neural+Articulated+Shape+Approximation.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/eccv/DengLJPH0T20>
+[Boyang Deng](https://dblp.org/pid/203/8282.html), [John P. Lewis](https://dblp.org/pid/83/6305.html), [Timothy Jeruzalski](https://dblp.org/pid/173/2643.html), [Gerard Pons-Moll](https://dblp.org/pid/66/8652.html), Geoffrey E. Hinton, [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), [Andrea Tagliasacchi](https://dblp.org/pid/46/5514.html):  
+NASA Neural Articulated Shape Approximation. [ECCV (7) 2020](https://dblp.org/db/conf/eccv/eccv2020-7.html#DengLJPH0T20): 612-628
+  * ![](https://dblp.org/img/n.png)
+[c153]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://openreview.net/forum?id=Skgy464Kvr)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ openreview.net (open access)](https://openreview.net/forum?id=Skgy464Kvr)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/iclr/QinFSRCH20.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/iclr/QinFSRCH20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/iclr/QinFSRCH20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/iclr/QinFSRCH20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/iclr/QinFSRCH20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/iclr/QinFSRCH20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/iclr/QinFSRCH20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/iclr/QinFSRCH20.xml)
+_dblp key:_
+      * conf/iclr/QinFSRCH20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DSkgy464Kvr)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.%22+at+%23dblp%0Ahttps%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DSkgy464Kvr)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DSkgy464Kvr&title=%22Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DSkgy464Kvr)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopenreview.net%2Fforum%3Fid%3DSkgy464Kvr&title=%22Detecting+and+Diagnosing+Adversarial+Images+with+Class-Conditional+Capsule+Reconstructions.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/iclr/QinFSRCH20>
+[Yao Qin](https://dblp.org/pid/66/10420-1.html), [Nicholas Frosst](https://dblp.org/pid/207/8270.html), [Sara Sabour](https://dblp.org/pid/172/1315.html), [Colin Raffel](https://dblp.org/pid/149/0082.html), [Garrison W. Cottrell](https://dblp.org/pid/c/GWCottrell.html), Geoffrey E. Hinton:  
+Detecting and Diagnosing Adversarial Images with Class-Conditional Capsule Reconstructions. [ICLR 2020](https://dblp.org/db/conf/iclr/iclr2020.html#QinFSRCH20)
+  * ![](https://dblp.org/img/n.png)
+[c152]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](http://proceedings.mlr.press/v119/chan20b.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ mlr.press (open access)](http://proceedings.mlr.press/v119/chan20b.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/icml/ChanSH0J20.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/icml/ChanSH0J20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/icml/ChanSH0J20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/icml/ChanSH0J20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/icml/ChanSH0J20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/icml/ChanSH0J20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/icml/ChanSH0J20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/icml/ChanSH0J20.xml)
+_dblp key:_
+      * conf/icml/ChanSH0J20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22+at+%23dblp%0Ahttp%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchan20b.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22+at+%23dblp%0Ahttp%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchan20b.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=http%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchan20b.html&title=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=http%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchan20b.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchan20b.html&title=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/icml/ChanSH0J20>
+[William Chan](https://dblp.org/pid/58/2301.html), [Chitwan Saharia](https://dblp.org/pid/228/8172.html), Geoffrey E. Hinton, [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), [Navdeep Jaitly](https://dblp.org/pid/04/6137.html):  
+Imputer: Sequence Modelling via Imputation and Dynamic Programming. [ICML 2020](https://dblp.org/db/conf/icml/icml2020.html#ChanSH0J20): 1403-1413
+  * ![](https://dblp.org/img/n.png)
+[c151]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](http://proceedings.mlr.press/v119/chen20j.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ mlr.press (open access)](http://proceedings.mlr.press/v119/chen20j.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/icml/ChenK0H20.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/icml/ChenK0H20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/icml/ChenK0H20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/icml/ChenK0H20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/icml/ChenK0H20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/icml/ChenK0H20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/icml/ChenK0H20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/icml/ChenK0H20.xml)
+_dblp key:_
+      * conf/icml/ChenK0H20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22+at+%23dblp%0Ahttp%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchen20j.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22+at+%23dblp%0Ahttp%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchen20j.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=http%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchen20j.html&title=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=http%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchen20j.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fproceedings.mlr.press%2Fv119%2Fchen20j.html&title=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/icml/ChenK0H20>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), Geoffrey E. Hinton:  
+A Simple Framework for Contrastive Learning of Visual Representations. [ICML 2020](https://dblp.org/db/conf/icml/icml2020.html#ChenK0H20): 1597-1607
+  * ![](https://dblp.org/img/n.png)
+[c150]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://proceedings.neurips.cc/paper/2020/hash/fcbc95ccdd551da181207c0c1400c655-Abstract.html)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ neurips.cc (open access)](https://proceedings.neurips.cc/paper/2020/hash/fcbc95ccdd551da181207c0c1400c655-Abstract.html)
+      * [![](https://dblp.org/img/info.dark.hollow.16x16.png)details & citations](https://dblp.org/rec/conf/nips/ChenKSNH20.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/nips/ChenKSNH20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/nips/ChenKSNH20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/nips/ChenKSNH20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/nips/ChenKSNH20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/nips/ChenKSNH20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/nips/ChenKSNH20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/nips/ChenKSNH20.xml)
+_dblp key:_
+      * conf/nips/ChenKSNH20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=title%3A%28Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%29)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22+at+%23dblp%0Ahttps%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2020%2Fhash%2Ffcbc95ccdd551da181207c0c1400c655-Abstract.html)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22+at+%23dblp%0Ahttps%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2020%2Fhash%2Ffcbc95ccdd551da181207c0c1400c655-Abstract.html)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2020%2Fhash%2Ffcbc95ccdd551da181207c0c1400c655-Abstract.html&title=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2020%2Fhash%2Ffcbc95ccdd551da181207c0c1400c655-Abstract.html)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fproceedings.neurips.cc%2Fpaper%2F2020%2Fhash%2Ffcbc95ccdd551da181207c0c1400c655-Abstract.html&title=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/nips/ChenKSNH20>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Kevin Swersky](https://dblp.org/pid/35/9381.html), [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), Geoffrey E. Hinton:  
+Big Self-Supervised Models are Strong Semi-Supervised Learners. [NeurIPS 2020](https://dblp.org/db/conf/nips/neurips2020.html#ChenKSNH20)
+  * ![](https://dblp.org/img/n.png)
+[c149]
+    * [![](https://dblp.org/img/paper.dark.hollow.16x16.png)](https://doi.org/10.1145/3397271.3402425)
+**view**
+      * [![](https://dblp.org/img/paper.dark.16x16.png)electronic edition via DOI](https://doi.org/10.1145/3397271.3402425)
+      * [![](https://dblp.org/img/paper-unpaywall.dark.16x16.png)unpaywalled version](https://unpaywall.org/10.1145%2F3397271.3402425)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/conf/sigir/Hinton20.html)
+_authority control:_
+      * [![Crossref API](https://dblp.org/img/crossref.dark.16x16.png)](https://api.crossref.org/works/10.1145%2F3397271.3402425)[![OpenAlex API](https://dblp.org/img/openalex.dark.16x16.png)](https://api.openalex.org/works/doi:10.1145%2F3397271.3402425)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/conf/sigir/Hinton20.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/conf/sigir/Hinton20.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/conf/sigir/Hinton20.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/conf/sigir/Hinton20.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/conf/sigir/Hinton20.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/conf/sigir/Hinton20.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/conf/sigir/Hinton20.xml)
+_dblp key:_
+      * conf/sigir/Hinton20
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=The+Next+Generation+of+Neural+Networks.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=The+Next+Generation+of+Neural+Networks.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=The+Next+Generation+of+Neural+Networks.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=The+Next+Generation+of+Neural+Networks.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=The+Next+Generation+of+Neural+Networks.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=The+Next+Generation+of+Neural+Networks.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=doi%3A10.1145%2F3397271.3402425)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22The+Next+Generation+of+Neural+Networks.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3397271.3402425)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22The+Next+Generation+of+Neural+Networks.%22+at+%23dblp%0Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3397271.3402425)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fdoi.org%2F10.1145%2F3397271.3402425&title=%22The+Next+Generation+of+Neural+Networks.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Fdoi.org%2F10.1145%2F3397271.3402425)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdoi.org%2F10.1145%2F3397271.3402425&title=%22The+Next+Generation+of+Neural+Networks.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/conf/sigir/Hinton20>
+Geoffrey E. Hinton:  
+The Next Generation of Neural Networks. [SIGIR 2020](https://dblp.org/db/conf/sigir/sigir2020.html#Hinton20): 1
+  * ![](https://dblp.org/img/n.png)
+[i41]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2002.03936)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2002.03936)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2002-03936.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2002-03936.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2002-03936.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2002-03936.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2002-03936.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2002-03936.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2002-03936.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2002-03936.xml)
+_dblp key:_
+      * journals/corr/abs-2002-03936
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Subclass+Distillation.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Subclass+Distillation.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Subclass+Distillation.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Subclass+Distillation.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Subclass+Distillation.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Subclass+Distillation.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2002.03936)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Subclass+Distillation.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.03936)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Subclass+Distillation.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.03936)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.03936&title=%22Subclass+Distillation.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.03936)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.03936&title=%22Subclass+Distillation.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2002-03936>
+[Rafael Müller](https://dblp.org/pid/242/8396.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), Geoffrey E. Hinton:  
+Subclass Distillation. [CoRR abs/2002.03936](https://dblp.org/db/journals/corr/corr2002.html#abs-2002-03936) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i40]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2002.05709)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2002.05709)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2002-05709.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2002-05709.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2002-05709.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2002-05709.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2002-05709.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2002-05709.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2002-05709.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2002-05709.xml)
+_dblp key:_
+      * journals/corr/abs-2002-05709
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2002.05709)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.05709)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.05709)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.05709&title=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.05709)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.05709&title=%22A+Simple+Framework+for+Contrastive+Learning+of+Visual+Representations.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2002-05709>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), Geoffrey E. Hinton:  
+A Simple Framework for Contrastive Learning of Visual Representations. [CoRR abs/2002.05709](https://dblp.org/db/journals/corr/corr2002.html#abs-2002-05709) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i39]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2002.07405)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2002.07405)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2002-07405.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2002-07405.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2002-07405.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2002-07405.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2002-07405.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2002-07405.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2002-07405.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2002-07405.xml)
+_dblp key:_
+      * journals/corr/abs-2002-07405
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Deflecting+Adversarial+Attacks.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Deflecting+Adversarial+Attacks.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Deflecting+Adversarial+Attacks.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Deflecting+Adversarial+Attacks.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Deflecting+Adversarial+Attacks.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Deflecting+Adversarial+Attacks.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2002.07405)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Deflecting+Adversarial+Attacks.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.07405)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Deflecting+Adversarial+Attacks.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.07405)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.07405&title=%22Deflecting+Adversarial+Attacks.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.07405)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.07405&title=%22Deflecting+Adversarial+Attacks.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2002-07405>
+[Yao Qin](https://dblp.org/pid/66/10420-1.html), [Nicholas Frosst](https://dblp.org/pid/207/8270.html), [Colin Raffel](https://dblp.org/pid/149/0082.html), [Garrison W. Cottrell](https://dblp.org/pid/c/GWCottrell.html), Geoffrey E. Hinton:  
+Deflecting Adversarial Attacks. [CoRR abs/2002.07405](https://dblp.org/db/journals/corr/corr2002.html#abs-2002-07405) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i38]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2002.08926)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2002.08926)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2002-08926.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2002-08926.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2002-08926.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2002-08926.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2002-08926.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2002-08926.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2002-08926.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2002-08926.xml)
+_dblp key:_
+      * journals/corr/abs-2002-08926
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2002.08926)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.08926)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2002.08926)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.08926&title=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.08926)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2002.08926&title=%22Imputer%3A+Sequence+Modelling+via+Imputation+and+Dynamic+Programming.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2002-08926>
+[William Chan](https://dblp.org/pid/58/2301.html), [Chitwan Saharia](https://dblp.org/pid/228/8172.html), Geoffrey E. Hinton, [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), [Navdeep Jaitly](https://dblp.org/pid/04/6137.html):  
+Imputer: Sequence Modelling via Imputation and Dynamic Programming. [CoRR abs/2002.08926](https://dblp.org/db/journals/corr/corr2002.html#abs-2002-08926) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i37]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2004.13912)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2004.13912)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2004-13912.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2004-13912.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2004-13912.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2004-13912.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2004-13912.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2004-13912.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2004-13912.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2004-13912.xml)
+_dblp key:_
+      * journals/corr/abs-2004-13912
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2004.13912)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2004.13912)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2004.13912)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2004.13912&title=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2004.13912)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2004.13912&title=%22Neural+Additive+Models%3A+Interpretable+Machine+Learning+with+Neural+Nets.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2004-13912>
+[Rishabh Agarwal](https://dblp.org/pid/210/6453.html), [Nicholas Frosst](https://dblp.org/pid/207/8270.html), [Xuezhou Zhang](https://dblp.org/pid/213/7993.html), [Rich Caruana](https://dblp.org/pid/c/RichCaruana.html), Geoffrey E. Hinton:  
+Neural Additive Models: Interpretable Machine Learning with Neural Nets. [CoRR abs/2004.13912](https://dblp.org/db/journals/corr/corr2004.html#abs-2004-13912) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i36]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2006.10029)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2006.10029)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2006-10029.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2006-10029.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2006-10029.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2006-10029.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2006-10029.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2006-10029.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2006-10029.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2006-10029.xml)
+_dblp key:_
+      * journals/corr/abs-2006-10029
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2006.10029)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2006.10029)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2006.10029)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2006.10029&title=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2006.10029)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2006.10029&title=%22Big+Self-Supervised+Models+are+Strong+Semi-Supervised+Learners.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2006-10029>
+[Ting Chen](https://dblp.org/pid/19/1766-7.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [Kevin Swersky](https://dblp.org/pid/35/9381.html), [Mohammad Norouzi](https://dblp.org/pid/12/7659-2.html), Geoffrey E. Hinton:  
+Big Self-Supervised Models are Strong Semi-Supervised Learners. [CoRR abs/2006.10029](https://dblp.org/db/journals/corr/corr2006.html#abs-2006-10029) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i35]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2011.03037)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2011.03037)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2011-03037.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2011-03037.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2011-03037.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2011-03037.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2011-03037.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2011-03037.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2011-03037.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2011-03037.xml)
+_dblp key:_
+      * journals/corr/abs-2011-03037
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Teaching+with+Commentaries.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Teaching+with+Commentaries.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2011.03037)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Teaching+with+Commentaries.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2011.03037)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Teaching+with+Commentaries.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2011.03037)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2011.03037&title=%22Teaching+with+Commentaries.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2011.03037)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2011.03037&title=%22Teaching+with+Commentaries.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2011-03037>
+[Aniruddh Raghu](https://dblp.org/pid/200/8793.html), [Maithra Raghu](https://dblp.org/pid/163/6374.html), [Simon Kornblith](https://dblp.org/pid/220/4059.html), [David Duvenaud](https://dblp.org/pid/86/9380.html), Geoffrey E. Hinton:  
+Teaching with Commentaries. [CoRR abs/2011.03037](https://dblp.org/db/journals/corr/corr2011.html#abs-2011-03037) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i34]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2011.13920)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2011.13920)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2011-13920.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2011-13920.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2011-13920.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2011-13920.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2011-13920.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2011-13920.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2011-13920.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2011-13920.xml)
+_dblp key:_
+      * journals/corr/abs-2011-13920
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Unsupervised+part+representation+by+Flow+Capsules.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Unsupervised+part+representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Unsupervised+part+representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Unsupervised+part+representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Unsupervised+part+representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Unsupervised+part+representation+by+Flow+Capsules.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2011.13920)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Unsupervised+part+representation+by+Flow+Capsules.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2011.13920)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Unsupervised+part+representation+by+Flow+Capsules.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2011.13920)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2011.13920&title=%22Unsupervised+part+representation+by+Flow+Capsules.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2011.13920)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2011.13920&title=%22Unsupervised+part+representation+by+Flow+Capsules.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2011-13920>
+[Sara Sabour](https://dblp.org/pid/172/1315.html), [Andrea Tagliasacchi](https://dblp.org/pid/46/5514.html), [Soroosh Yazdani](https://dblp.org/pid/87/6842.html), Geoffrey E. Hinton, [David J. Fleet](https://dblp.org/pid/07/2099.html):  
+Unsupervised part representation by Flow Capsules. [CoRR abs/2011.13920](https://dblp.org/db/journals/corr/corr2011.html#abs-2011-13920) (2020)
+  * ![](https://dblp.org/img/n.png)
+[i33]
+    * [![](https://dblp.org/img/paper-oa.dark.hollow.16x16.png)](https://arxiv.org/abs/2012.04718)
+**view**
+      * [![](https://dblp.org/img/paper-oa.dark.16x16.png)electronic edition @ arxiv.org (open access)](https://arxiv.org/abs/2012.04718)
+      * [![](https://dblp.org/img/info.dark.16x16.png)details & citations](https://dblp.org/rec/journals/corr/abs-2012-04718.html)
+    * [![](https://dblp.org/img/download.dark.hollow.16x16.png)](https://dblp.org/rec/journals/corr/abs-2012-04718.html?view=bibtex)
+**export record**
+      * [![](https://dblp.org/img/bibtex.dark.16x16.png)BibTeX](https://dblp.org/rec/journals/corr/abs-2012-04718.html?view=bibtex)
+      * [![](https://dblp.org/img/endnote.dark.16x16.png)RIS](https://dblp.org/rec/journals/corr/abs-2012-04718.ris)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF N-Triples](https://dblp.org/rec/journals/corr/abs-2012-04718.nt)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF Turtle](https://dblp.org/rec/journals/corr/abs-2012-04718.ttl)
+      * [![](https://dblp.org/img/rdf.dark.16x16.png)RDF/XML](https://dblp.org/rec/journals/corr/abs-2012-04718.rdf)
+      * [![](https://dblp.org/img/xml.dark.16x16.png)XML](https://dblp.org/rec/journals/corr/abs-2012-04718.xml)
+_dblp key:_
+      * journals/corr/abs-2012-04718
+    * [![](https://dblp.org/img/search-external.dark.hollow.16x16.png)](https://google.com/search?q=Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.)
+**ask others**
+      * [![](https://dblp.org/img/google.dark.16x16.png)Google](https://google.com/search?q=Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/google-scholar.dark.16x16.png)Google Scholar](https://scholar.google.com/scholar?q=Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/semscholar.dark.16x16.png)Semantic Scholar](https://www.semanticscholar.org/search?q=Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/internetarchive.dark.16x16.png)Internet Archive Scholar](https://scholar.archive.org/search?q=Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/citeseer.dark.16x16.png)CiteSeerX](https://citeseerx.ist.psu.edu/search_result?query=Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.)
+      * [![](https://dblp.org/img/publons.dark.16x16.png)PubPeer](https://www.pubpeer.com/search?q=arxiv%3A2012.04718)
+    * [![](https://dblp.org/img/link.dark.hollow.16x16.png)](https://bsky.app/intent/compose?text=%22Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2012.04718)
+**share record**
+      * [![](https://dblp.org/img/bluesky.dark.16x16.png)Bluesky](https://bsky.app/intent/compose?text=%22Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.%22+at+%23dblp%0Ahttps%3A%2F%2Farxiv.org%2Fabs%2F2012.04718)
+      * [![](https://dblp.org/img/reddit.dark.16x16.png)Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Farxiv.org%2Fabs%2F2012.04718&title=%22Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.%22)
+      * [![](https://dblp.org/img/bibsonomy.dark.16x16.png)BibSonomy](https://www.bibsonomy.org/editPublication?url=https%3A%2F%2Farxiv.org%2Fabs%2F2012.04718)
+      * [![](https://dblp.org/img/linkedin.dark.16x16.png)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Farxiv.org%2Fabs%2F2012.04718&title=%22Canonical+Capsules%3A+Unsupervised+Capsules+in+Canonical+Pose.%22&source=dblp+computer+science+bibliography)
+_persistent URL:_
+      * <https://dblp.org/rec/journals/corr/abs-2012-04718>
+[Weiwei Sun](https://dblp.org/pid/63/6566.html), [Andrea Tagliasacchi](https://dblp.org/pid/46/5514.html), [Boyang Deng](https://dblp.org/pid/203/8282.html), [Sara Sabour](https://dblp.org/pid/172/1315.html), [Soroosh Yazdani](https://dblp.org/pid/87/6842.html), Geoffrey E. Hinton, [Kwang Moo Yi](https://dblp.org/pid/30/5082.html):  
+Canonical Capsules: Unsupervised Capsules in Canonical Pose. [CoRR abs/2012.04718](https://dblp.org/db/journals/corr/corr2012.html#abs-2012-04718) (2020)
+  * _no results_

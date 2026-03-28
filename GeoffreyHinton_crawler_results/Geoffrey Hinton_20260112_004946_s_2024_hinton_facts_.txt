@@ -1,0 +1,5 @@
+Source: https://www.nobelprize.org/prizes/physics/2024/hinton/facts/
+Processed: 2026-01-12T00:49:47.000131
+Total Time: 13.78s
+--------------------------------------------------
+Geoffrey Hinton was awarded the Nobel Prize in Physics in 2024. He was born on December 6, 1947, in London, United Kingdom. At the time of the award, he was affiliated with the University of Toronto in Toronto, Canada. The prize motivation recognized his foundational discoveries and inventions in machine learning with artificial neural networks. Hinton used tools from statistical physics to create the Boltzmann machine between 1983 and 1985, which contributed significantly to image classification and creation.

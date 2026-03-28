@@ -1,0 +1,22 @@
+{
+  "id": "0431ded2-c69a-41c3-864f-216562a3331d",
+  "type": "从持久化文章抽取",
+  "input": "D:\\JiangXue\\projects\\reasearcher\\crawler_results",
+  "status": "失败",
+  "created_at": "2026-01-12T13:45:29.738889",
+  "graph_id": null,
+  "params": {
+    "articles_dir": "D:\\JiangXue\\projects\\reasearcher\\crawler_results"
+  },
+  "processing_time": 0.0,
+  "error_message": "name 'os' is not defined",
+  "crawl_stage": null,
+  "current_round": null,
+  "urls_processed": 0,
+  "urls_pending": 0,
+  "articles_processed": 0,
+  "articles_pending": 0,
+  "average_url_time": 0.0,
+  "average_article_time": 0.0,
+  "estimated_time_remaining": 0.0
+}

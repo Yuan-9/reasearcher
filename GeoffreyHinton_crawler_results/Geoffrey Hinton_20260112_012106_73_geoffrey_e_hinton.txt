@@ -1,0 +1,5 @@
+Source: https://www.sciencedirect.com/author/7006699573/geoffrey-e-hinton
+Processed: 2026-01-12T01:21:06.334040
+Total Time: 39.75s
+--------------------------------------------------
+Geoffrey Hinton published a Nobel Lecture on Boltzmann machines in Reviews of Modern Physics in 2025. He co-authored 'Managing extreme AI risks amid rapid progress: Preparation requires technical research and development, as well as adaptive, proactive governance' with Y. Bengio, S. Mindermann, and others in Science New York N Y in 2024. Hinton also contributed to 'Robust and data-efficient generalization of self-supervised machine learning for diagnostic imaging' in Nature Biomedical Engineering in 2023. Additionally, he has published several conference papers including 'SCALING FORWARD GRADIENT WITH LOCAL LOSSES', 'A Generalist Framework for Panoptic Segmentation of Images and Videos', 'ANALOG BITS: GENERATING DISCRETE DATA USING DIFFUSION MODELS WITH SELF-CONDITIONING', 'PIX2SEQ: A LANGUAGE MODELING FRAMEWORK FOR OBJECT DETECTION', and 'A Unified Sequence Interface for Vision Tasks' in 2023 and 2022.

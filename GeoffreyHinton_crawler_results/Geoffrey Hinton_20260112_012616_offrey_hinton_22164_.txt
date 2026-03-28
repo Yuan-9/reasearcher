@@ -1,0 +1,5 @@
+Source: https://theoutpost.ai/news-story/google-funds-10-m-chair-at-university-of-toronto-to-honor-nobel-prize-winner-geoffrey-hinton-22164/
+Processed: 2026-01-12T01:26:16.549877
+Total Time: 16.27s
+--------------------------------------------------
+Google is investing 10 million CAD to establish the Hinton Chair in Artificial Intelligence at the University of Toronto. This chair honors Nobel laureate Geoffrey Hinton's foundational work on neural networks. The university will match the donation, creating a 20 million CAD initiative to recruit scholars and drive AI innovations. Geoffrey Hinton, a professor emeritus at UofT, spent a decade at Google before leaving in May 2023. His work laid the groundwork for modern AI systems. The Hinton Chair will help recruit scholars, educate students, and inspire AI startups. The initiative aims to advance AI research and innovation at the University of Toronto, a global leader in AI research.

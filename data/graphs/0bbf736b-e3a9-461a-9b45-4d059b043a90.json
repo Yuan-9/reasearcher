@@ -1,0 +1,22 @@
+{
+  "graph_id": "0bbf736b-e3a9-461a-9b45-4d059b043a90",
+  "nodes": [
+    {
+      "id": "3fdcc38c-0fd6-407c-b0e7-c8ee4ca1d5b6",
+      "name": "张华平",
+      "category": "人物",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c2d302a7-a393-46fa-9d02-4136c64c69eb",
+      "name": "北京理工大学",
+      "category": "机构",
+      "properties": {
+        "confidence": 0.8
+      }
+    }
+  ],
+  "edges": []
+}

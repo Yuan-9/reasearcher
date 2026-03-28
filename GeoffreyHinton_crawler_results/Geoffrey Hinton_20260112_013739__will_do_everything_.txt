@@ -1,0 +1,5 @@
+Source: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+Processed: 2026-01-12T01:37:39.976615
+Total Time: 16.32s
+--------------------------------------------------
+November 3, 2020 Noah Berger / AP Geoffrey Hinton stated that there will be a need for many conceptual breakthroughs in the AI field and a significant increase in scale. He also mentioned that neural networks are adept at handling small amounts of data with a large number of parameters, but humans are even more skilled. Geoffrey Hinton explained that the brain contains large vectors of neural activity.

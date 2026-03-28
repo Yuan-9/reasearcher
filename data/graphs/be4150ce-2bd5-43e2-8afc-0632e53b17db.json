@@ -1,0 +1,89 @@
+{
+  "graph_id": "be4150ce-2bd5-43e2-8afc-0632e53b17db",
+  "nodes": [
+    {
+      "id": "a5edbde2-b772-42d3-9674-802f5d0b588c",
+      "name": "杰弗里·辛顿",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e91233ea-96d9-4282-8902-7811d8b949fc",
+      "name": "剑桥大学实验心理学学士学位",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e09e9e70-72dd-4f2c-a44f-933df94ad3fd",
+      "name": "苏塞克斯大学认知科学研究项目研究员",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5d9350e2-9f47-4831-810b-8c3b05defb26",
+      "name": "爱丁堡大学人工智能学博士学位",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "43a17077-cb1d-47cc-8fbd-20f3f29cd3da",
+      "source": "a5edbde2-b772-42d3-9674-802f5d0b588c",
+      "target": "e91233ea-96d9-4282-8902-7811d8b949fc",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.9123837947845459,
+        "sentence": "杰弗里·辛顿于1970年获得剑桥大学实验心理学学士学位；1976年受聘为苏塞克斯大学认知科学研究项目研究员；1978年获得爱丁堡大学人工智能学博士学位。"
+      }
+    },
+    {
+      "id": "e279bb72-c64c-48c2-8c55-5c4d208dbcd0",
+      "source": "a5edbde2-b772-42d3-9674-802f5d0b588c",
+      "target": "e09e9e70-72dd-4f2c-a44f-933df94ad3fd",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.9662197828292847,
+        "sentence": "杰弗里·辛顿于1970年获得剑桥大学实验心理学学士学位；1976年受聘为苏塞克斯大学认知科学研究项目研究员；1978年获得爱丁堡大学人工智能学博士学位。"
+      }
+    },
+    {
+      "id": "dc7400f3-6d78-49f6-be27-a8b226b62215",
+      "source": "a5edbde2-b772-42d3-9674-802f5d0b588c",
+      "target": "5d9350e2-9f47-4831-810b-8c3b05defb26",
+      "relationship": "publish_in",
+      "properties": {
+        "confidence": 0.47712427377700806,
+        "sentence": "杰弗里·辛顿于1970年获得剑桥大学实验心理学学士学位；1976年受聘为苏塞克斯大学认知科学研究项目研究员；1978年获得爱丁堡大学人工智能学博士学位。"
+      }
+    },
+    {
+      "id": "48f476b2-abdb-4b24-8784-062961d1fa57",
+      "source": "e91233ea-96d9-4282-8902-7811d8b949fc",
+      "target": "e09e9e70-72dd-4f2c-a44f-933df94ad3fd",
+      "relationship": "hyponym_of",
+      "properties": {
+        "confidence": 0.8476568460464478,
+        "sentence": "杰弗里·辛顿于1970年获得剑桥大学实验心理学学士学位；1976年受聘为苏塞克斯大学认知科学研究项目研究员；1978年获得爱丁堡大学人工智能学博士学位。"
+      }
+    },
+    {
+      "id": "86997e31-2322-4f50-bdc8-eb2f26180cf2",
+      "source": "e91233ea-96d9-4282-8902-7811d8b949fc",
+      "target": "5d9350e2-9f47-4831-810b-8c3b05defb26",
+      "relationship": "cite",
+      "properties": {
+        "confidence": 0.7243011593818665,
+        "sentence": "杰弗里·辛顿于1970年获得剑桥大学实验心理学学士学位；1976年受聘为苏塞克斯大学认知科学研究项目研究员；1978年获得爱丁堡大学人工智能学博士学位。"
+      }
+    }
+  ]
+}

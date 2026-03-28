@@ -1,0 +1,5 @@
+Source: https://scispace.com/authors/geoffrey-e-hinton-1o16xmi2re
+Processed: 2026-01-12T01:47:29.957088
+Total Time: 44.16s
+--------------------------------------------------
+Geoffrey E. Hinton is an academic researcher from Google. He has contributed to research in topics: Artificial neural network and Computer science. Hinton has an h-index of 157 and co-authored 414 publications. His previous affiliations include the Canadian Institute for Advanced Research and the Max Planck Society.

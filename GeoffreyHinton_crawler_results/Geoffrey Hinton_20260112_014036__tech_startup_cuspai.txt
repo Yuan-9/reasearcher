@@ -1,0 +1,5 @@
+Source: https://www.computing.co.uk/news/4324721/geoffrey-hinton-joins-climate-tech-startup-cuspai
+Processed: 2026-01-12T01:40:36.232947
+Total Time: 16.74s
+--------------------------------------------------
+Geoffrey Hinton joins the advisory board of Cambridge-based startup CuspAI. CuspAI is developing a search engine to discover new materials for removing carbon dioxide from the atmosphere. The startup was founded by Professor Max Welling and Dr Chad Edwards. CuspAI has raised $30 million in a seed funding round led by Hoxton Ventures, with additional funding from Basis Set Ventures and Lightspeed Venture Partners.

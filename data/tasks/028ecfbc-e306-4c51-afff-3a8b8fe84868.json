@@ -1,0 +1,20 @@
+{
+  "id": "028ecfbc-e306-4c51-afff-3a8b8fe84868",
+  "type": "一键生成",
+  "input": "Geoffrey Hinton",
+  "status": "运行中",
+  "created_at": "2026-01-12T00:45:08.348003",
+  "graph_id": null,
+  "params": {},
+  "processing_time": null,
+  "error_message": null,
+  "crawl_stage": "抽取",
+  "current_round": 1,
+  "urls_processed": 167,
+  "urls_pending": 0,
+  "articles_processed": 68,
+  "articles_pending": 68,
+  "average_url_time": 39.439334113022376,
+  "average_article_time": 0.0,
+  "estimated_time_remaining": 0.0
+}

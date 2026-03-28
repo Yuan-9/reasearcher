@@ -1,0 +1,33 @@
+{
+  "graph_id": "21232f75-b71a-4c28-a542-1767867a9f3d",
+  "nodes": [
+    {
+      "id": "f5d6786c-7fb7-4977-bde6-4d64fbdf5e53",
+      "name": "ZhangHuaPing",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "3a92102c-ba49-40a6-b527-e89233b2f275",
+      "name": "ZhangBaoHua",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "cd2c2ce1-1e6c-4d08-8eb5-e6fe76a6f518",
+      "source": "f5d6786c-7fb7-4977-bde6-4d64fbdf5e53",
+      "target": "3a92102c-ba49-40a6-b527-e89233b2f275",
+      "relationship": "related_context",
+      "properties": {
+        "confidence": 0.46177923679351807,
+        "sentence": "ZhangHuaPing is the teacher of ZhangBaoHua."
+      }
+    }
+  ]
+}

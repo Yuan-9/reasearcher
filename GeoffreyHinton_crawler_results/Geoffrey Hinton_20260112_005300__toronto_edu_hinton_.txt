@@ -1,0 +1,62 @@
+Source: https://www.cs.toronto.edu/~hinton/
+Processed: 2026-01-12T00:53:00.581493
+Total Time: 106.14s
+--------------------------------------------------
+LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol. 521, pp 436-444.
+Hinton, G. E. and Salakhutdinov, R. R. (2006) Reducing the dimensionality of data with neural networks. Science, Vol. 313. no. 5786, pp. 504 - 507, 28 July 2006.
+Curriculum Vitae [pdf](https://www.cs.toronto.edu/~hinton/shortcv.pdf)
+Biographical sketch [link](https://www.cs.toronto.edu/~hinton/bio.html)
+Brief Bio [link](https://www.cs.toronto.edu/~hinton/briefbio23.txt)
+Photographs [link](https://www.cs.toronto.edu/~hinton/geoffphotos.html)
+Publications by year [link](https://www.cs.toronto.edu/~hinton/papers.html)
+Slides of public talks [link](https://www.cs.toronto.edu/~hinton/talks.html)
+CBS 60 Minutes, Sept 2023 [video](https://www.youtube.com/watch?v=qrvK_KuIeJk)
+Interview at Collision Conference, Toronto, June 2023 [video](https://www.cs.toronto.edu/~hinton/collision.mp4)
+CNN Amanpour and Company, May 2023 [video](https://www.youtube.com/watch?v=Y6Sgp7y178k&t=935s)
+PBS, May 2023 [video](https://www.youtube.com/watch?v=yAgQWnD31nE)
+BBC News, May 2023 [video](https://www.youtube.com/watch?v=DsBGaHywRhs)
+CNN Jake Tapper, May 2023 [video](https://www.youtube.com/watch?v=FAbsoxQtUwM&t=3s)
+CBC The National, May 2023 [video](https://www.youtube.com/watch?v=CkTUgOOa3n8&t=99s)
+CBS Morning News, March 2023 [video](https://www.youtube.com/watch?v=qpoRO378qRY&t=13s)
+Interview on CBC radio 'The Current', May 5 2015 [audio](http://www.cbc.ca/radio/thecurrent/the-current-for-may-5-2015-1.3061292)
+The Romanes Lecture (40mins) [YouTube](https://www.youtube.com/watch?v=N1TEjTeQeg0&t=39s)
+The Arthur Miller Lecture on Science and Ethics (1.13hr) [YouTube](https://www.youtube.com/watch?v=iWPo7Yhg7Vc&t=121s)
+Two Paths to Intelligence (1hr) [YouTube](https://www.youtube.com/watch?v=rGgGOccMEiY&t=60s)
+Brains, Sex and Machine Learning (1hr) [YouTube](http://www.youtube.com/watch?v=DleXA5ADG78)
+The Next Generation of Neural Networks (1hr) [YouTube](http://www.youtube.com/watch?v=AyzOUbkUf3M)
+Recent Developments in Deep Learning (1hr) [YouTube](http://www.youtube.com/watch?v=VdIURAu1-aU)
+Deep Belief Nets (3hrs) [Tutorial](http://videolectures.net/jul09_hinton_deeplearn/) [ppt](https://www.cs.toronto.edu/~hinton/ucltutorial.ppt) [pdf](https://www.cs.toronto.edu/~hinton/ucltutorial.pdf) [readings](http://www.cs.toronto.edu/~hinton/deeprefs.html)
+How to do backpropagation in a brain (20mins) [Workshop Talk](http://www.cs.nyu.edu/~yann/deep07/videos/mov010.avi) [ppt2007](https://www.cs.toronto.edu/~hinton/backpropincortex2007.ppt) [pdf2007](https://www.cs.toronto.edu/~hinton/backpropincortex2007.pdf) [ppt2014](https://www.cs.toronto.edu/~hinton/backpropincortex2014.ppt) [pdf2014](https://www.cs.toronto.edu/~hinton/backpropincortex2014.pdf)
+Neural Networks for Machine Learning [Coursera Course](https://www.cs.toronto.edu/~hinton/coursera_lectures.html)(.mp4) [Lecture Slides](https://www.cs.toronto.edu/~hinton/coursera_slides.html)(.pptx or .pdf)
+csc321 Spring 2013 [Old University of Toronto Course](http://www.cs.toronto.edu/~tijmen/csc321/)(undergrad)
+csc2535 Spring 2013 [Old University of Toronto Course](https://www.cs.toronto.edu/~hinton/csc2535/index.html)(graduate)
+2011 NIPS workshop talk pdf [Old Tutorial Slides](https://www.cs.toronto.edu/~hinton/grenada.pdf) [ppt](https://www.cs.toronto.edu/~hinton/grenada.ppt)
+paper on Transforming Autoencoders [Old Tutorial Slides](http://www.cs.toronto.edu/~hinton/absps/transauto6.pdf)
+2007 NIPS tutorial html [Old Tutorial Slides](https://www.cs.toronto.edu/~hinton/nipstutorial/nipstut3.htm) [ppt](https://www.cs.toronto.edu/~hinton/nipstutorial/nipstut3.ppt) [ps](https://www.cs.toronto.edu/~hinton/nipstutorial/nipstut3.ps) [pdf](https://www.cs.toronto.edu/~hinton/nipstutorial/nipstut3.pdf)
+Readings: 2007 NIPS tutorial [Old Tutorial Slides](http://www.cs.toronto.edu/~hinton/csc2515/deeprefs.html)
+CIFAR Summer School 2007 [Old Tutorial Slides](http://www.cs.toronto.edu/~amnih/cifar/)
+CIAR Summer School 2006 [Old Tutorial Slides](http://www.cs.toronto.edu/~vnair/ciar/)
+CIFAR Summer School 2005 [Old Tutorial Slides](https://www.cs.toronto.edu/~hinton/sstut.html)
+List of Past Tutorials [Old Tutorial Slides](https://www.cs.toronto.edu/~hinton/nntut.html)
+generating digits [Movies](http://www.cs.toronto.edu/~hinton/digits.html)
+speaking with a glove (Sidney Fels) [Movies](http://www.cs.toronto.edu/~hinton/glovetalk.mov)
+Matlab for Science paper [Matlab Code](http://www.cs.toronto.edu/~hinton/MatlabForSciencePaper.html)
+t-SNE software [Matlab Code](http://homepage.tudelft.nl/19j49/t-SNE.html)
+trajectory from motor program [Matlab Code](https://www.cs.toronto.edu/~hinton/code/computetraj.m)
+ink from trajectory [Matlab Code](https://www.cs.toronto.edu/~hinton/code/drawtraj.m)
+introduction to python [Matlab Code](https://www.cs.toronto.edu/~hinton/python.jpg)
+Current PhD and Master's Students [Supervision](https://www.cs.toronto.edu/~hinton/gradstucurrent.html)
+Former PhD Students [Supervision](https://www.cs.toronto.edu/~hinton/gradstuphd.html)
+Former Master's Students [Supervision](https://www.cs.toronto.edu/~hinton/gradstumasters.html)
+PostDocs [Supervision](https://www.cs.toronto.edu/~hinton/postdocs.html)
+learning.cs.toronto.edu [Machine Learning at Toronto](http://learning.cs.toronto.edu)
+www.cs.toronto.edu/~hinton [Home Page](http://www.cs.toronto.edu/~hinton)
+Department of Computer Science
+email: geoffrey [dot] hinton [at] gmail [dot] com
+University of Toronto
+voice: send email
+fax: scan and send email
+6 King's College Rd.
+Toronto, Ontario
+Information for prospective students, postdocs and visitors:
+I will not be taking any more students, postdocs or visitors.

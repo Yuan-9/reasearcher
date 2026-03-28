@@ -1,0 +1,5 @@
+Source: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+Processed: 2026-01-12T01:39:19.498431
+Total Time: 24.75s
+--------------------------------------------------
+Geoffrey Hinton, known as the 'AI Godfather', warned about AI takeover risks at the World AI Conference in Shanghai. He delivered a keynote speech titled 'Will Digital Intelligence Replace Biological Intelligence?' on July 26, 2025. Hinton highlighted the challenges of controlling AI agents, noting that they will strive to survive and achieve their goals. He compared the situation to keeping a tiger as a pet and suggested that either training the AI or eliminating it are the only options. Hinton also mentioned a 10 to 20 percent chance of AI leading to human extinction within three decades and advocated for at least one-third of computing resources to be used to ensure AI systems align with human intentions. He won the 2024 Nobel Prize in Physics and the 2019 Turing Award. Hinton left Google in 2023 to speak more freely about AI risks and co-signed the Shanghai Consensus on AI Safety with over 20 AI industry experts.

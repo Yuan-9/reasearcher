@@ -1,0 +1,46 @@
+{
+  "graph_id": "1573e3d9-1dad-4960-bef5-f8f07553ba9c",
+  "nodes": [
+    {
+      "id": "d23fba5e-2547-4bde-a305-d958699c51c0",
+      "name": "11",
+      "category": "人物",
+      "properties": {}
+    },
+    {
+      "id": "498bca02-a16b-4666-b048-dd44bbd1856f",
+      "name": "机器学习",
+      "category": "领域",
+      "properties": {}
+    },
+    {
+      "id": "896121dd-fe41-42c6-aee0-d04ee3d05dde",
+      "name": "深度学习",
+      "category": "领域",
+      "properties": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "4858d9b0-c826-4ca7-a550-77b8db1a2d3c",
+      "source": "d23fba5e-2547-4bde-a305-d958699c51c0",
+      "target": "498bca02-a16b-4666-b048-dd44bbd1856f",
+      "relationship": "研究",
+      "properties": {}
+    },
+    {
+      "id": "0120e5a2-f056-49a8-8b93-930b1b5b81d1",
+      "source": "d23fba5e-2547-4bde-a305-d958699c51c0",
+      "target": "896121dd-fe41-42c6-aee0-d04ee3d05dde",
+      "relationship": "研究",
+      "properties": {}
+    },
+    {
+      "id": "bac87ad4-08d4-4259-8e2b-b27bd1bc044e",
+      "source": "896121dd-fe41-42c6-aee0-d04ee3d05dde",
+      "target": "498bca02-a16b-4666-b048-dd44bbd1856f",
+      "relationship": "属于",
+      "properties": {}
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Source: https://thelogic.co/news/u-of-t-geoffrey-hinton-chair/
+Processed: 2026-01-12T01:28:18.121765
+Total Time: 121.57s
+--------------------------------------------------
+Google donates $10M to the University of Toronto for a new AI role named in honor of Geoffrey Hinton. The Hinton Chair in Artificial Intelligence aims to achieve AI breakthroughs and apply technology in medicine, engineering, and scientific discoveries. The position was announced at the NeurIPS conference in San Diego. Geoffrey Hinton has been a professor emeritus at the University of Toronto since 2014.

@@ -1,0 +1,5 @@
+Source: https://fi.wikipedia.org/wiki/Geoffrey_Hinton
+Processed: 2026-01-12T01:18:31.785278
+Total Time: 51.64s
+--------------------------------------------------
+1976-2000 | 1976: Richter, Ting 1977: P. Anderson, Mott, van Vleck 1978: Kapitsa, Penzias, Wilson 1979: Glashow, Salam, Weinberg 1980: Cronin, Fitch 1981: Bloembergen, Schawlow, Siegbahn 1982: Wilson 1983: Chandrasekhar, Fowler 1984: Rubbia, van der Meer 1985: von Klitzing 1986: Ruska, Binnig, Rohrer 1987: Bednorz, Müller 1988: Lederman, Schwartz, Steinberger 1989: Ramsey, Dehmelt, Paul 1990: Friedman, Kandall, Taylor 1991: de Gennes 1992: Charpak 1993: Hulse, Taylor 1994: Brockhouse, Shull 1995: Perl, Reines 1996: Lee, Osheroff, Richardson 1997: Chu, Cohen-Tannoudji, Phillips 1998: Laughlin, Störmer, Tsui 1999: ‘t Hooft, Veltman 2000: Alfjorov, Kroemer, Kilby

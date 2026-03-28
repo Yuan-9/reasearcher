@@ -1,0 +1,5 @@
+Source: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+Processed: 2026-01-12T01:36:06.825447
+Total Time: 17.08s
+--------------------------------------------------
+Interview with 2024 physics laureate Geoffrey Hinton recorded on 6 December 2024 during Nobel Week in Stockholm, Sweden. Hinton discusses his Nobel Prize, growing up in a family of researchers, interest in AI, risks of AI, AI's potential to outsmart humans, personal qualities for scientific success, advice to young researchers, scientists' responsibilities in society, career reflections, and plans for prize money. In a separate interview, Hinton explains his initial skepticism about the Nobel Prize call, his views on machine learning, safety research, and the need for control over AI. He also discusses his interdisciplinary approach to understanding the brain and his concerns about AI's potential impact.

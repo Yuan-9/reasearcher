@@ -1,0 +1,5 @@
+Source: https://www.semanticscholar.org/author/Geoffrey-E.-Hinton/1695689
+Processed: 2026-01-12T01:10:13.299365
+Total Time: 27.58s
+--------------------------------------------------
+A discriminatively trained, multi-layer capsule system, developed by Geoffrey Hinton, achieves state-of-the-art performance on MNIST and is considerably better than a convolutional net at recognizing highly overlapping digits. Geoffrey Hinton has 468 publications, an h-index of 162, and 567,827 citations. He is a co-author of the paper 'ImageNet classification with deep convolutional neural networks' published in Communications of the ACM on December 3, 2012.

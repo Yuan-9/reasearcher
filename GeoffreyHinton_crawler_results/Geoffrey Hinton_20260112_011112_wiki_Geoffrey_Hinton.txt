@@ -1,0 +1,5 @@
+Source: https://af.wikipedia.org/wiki/Geoffrey_Hinton
+Processed: 2026-01-12T01:11:12.419491
+Total Time: 34.62s
+--------------------------------------------------
+Geoffrey Hinton is a researcher.

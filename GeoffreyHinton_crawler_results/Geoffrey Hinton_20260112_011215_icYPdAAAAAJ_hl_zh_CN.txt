@@ -1,0 +1,5 @@
+Source: https://scholar.google.co.uk/citations?user=JicYPdAAAAAJ&hl=zh-CN
+Processed: 2026-01-12T01:12:15.903199
+Total Time: 63.48s
+--------------------------------------------------
+Geoffrey Hinton is an Emeritus Professor of Computer Science at the University of Toronto. He has contributed to the fields of machine learning, psychology, artificial intelligence, cognitive science, and computer science. Hinton has authored numerous publications, including 'Imagenet classification with deep convolutional neural networks,' 'Deep learning,' 'Visualizing data using t-SNE,' 'Learning internal representations by error-propagation,' 'Dropout: a simple way to prevent neural networks from overfitting,' and others. His work has been highly cited and has had a significant impact on the field.

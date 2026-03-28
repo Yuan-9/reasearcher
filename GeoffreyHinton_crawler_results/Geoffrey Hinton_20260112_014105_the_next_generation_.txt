@@ -1,0 +1,5 @@
+Source: https://kikasworld.com/2025/05/31/lessons-from-hintons-journey-and-advice-for-the-next-generation/
+Processed: 2026-01-12T01:41:05.593608
+Total Time: 29.36s
+--------------------------------------------------
+Hinton faced decades of ridicule before neural networks triumphed. 'Self-doubt is normal. What matters is persisting.' As a professor, Hinton prioritized nurturing curiosity. His protégés, like OpenAI's Ilya Sutskever, credit his openness. 'He treated us as collaborators, not just students.' Hinton rarely read papers upfront. He solved problems first, then checked the literature. 'Reading rots the mind if it replaces doing.' He advocates for math fundamentals, urging students to blend computer science with cognitive science, ethics, and humanities. 'AI isn’t just code—it’s psychology, philosophy, and power.' Form study groups to learn by teaching. 'Explaining concepts reveals gaps in your own understanding.'

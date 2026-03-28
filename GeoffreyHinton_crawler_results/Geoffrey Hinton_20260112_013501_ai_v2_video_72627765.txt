@@ -1,0 +1,5 @@
+Source: https://www.dw.com/en/artificial-intelligence-ai-geoffrey-hinton-godfather-of-ai-v2/video-72627765
+Processed: 2026-01-12T01:35:01.831482
+Total Time: 21.65s
+--------------------------------------------------
+Geoffrey Hinton, known as the Godfather of AI, is a British-Canadian computer scientist. He expresses concerns about the rapid advancement of AI technologies. Hinton emphasizes the potential positive impact of AI but also the serious risks if left unchecked. He warns about the increasing power and autonomy of AI systems, which raise ethical and safety questions. Hinton stresses the urgency of implementing robust government regulations to manage these risks and prevent misuse, especially in areas like misinformation, surveillance, and job displacement. He also advocates for global cooperation in AI development, prioritizing human well-being and long-term safety.

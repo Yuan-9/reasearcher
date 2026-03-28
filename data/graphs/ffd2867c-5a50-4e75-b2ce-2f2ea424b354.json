@@ -1,0 +1,1289 @@
+{
+  "graph_id": "ffd2867c-5a50-4e75-b2ce-2f2ea424b354",
+  "nodes": [
+    {
+      "id": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "name": "Geoffrey Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c861df28-fa93-4e11-8826-8ed3a364d495",
+      "name": "citizenship",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a25e9f8a-58d5-4eb4-8ea3-b68e31b9fd70",
+      "name": "H. E. Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "b8faa1b2-5e3f-41f3-b658-c4cbe8191ef4",
+      "name": "Google",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "78ee1f49-9bcc-40c7-adae-bf52b2ecd34d",
+      "name": "artificial intelligence",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "76b1aefe-cf23-4515-a0ef-4646a1e2c686",
+      "name": "He",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "1e4d13d3-5b28-4331-b3f1-8437a019e248",
+      "name": "Albert Einstein",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5de99fbe-0d82-41cf-b83b-761325942488",
+      "name": "Niels Bohr",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c81c2a4c-ae11-42fa-9f7b-c295031e97db",
+      "name": "Enrico Fermi",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "bbc48c5d-282b-4080-889a-d0af577e8098",
+      "name": "Nobel Prize in Physics",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "fdb0565e-6ff5-415e-a1f1-f9fed10ee963",
+      "name": "professor emeritus",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "59bfbcf5-8daa-498e-a7c0-6cb8a0811966",
+      "name": "University of Toronto",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "f072deb3-8fd6-4a75-8d97-eec66e079933",
+      "name": "Princeton University",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "943b1cf3-7a21-4b0e-8305-a0ae7730f413",
+      "name": "John Hopfield",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aa12e271-1b3d-4dab-a444-92407e49f069",
+      "name": "artificial neural networks",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e8920825-dc23-473f-b4b3-c0f7de8c09af",
+      "name": "helping computers learn",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "61be31eb-ea56-4266-9e3d-f09563786e17",
+      "name": "scientist",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e56650d2-b01f-4b1a-99ef-abd90d9db59a",
+      "name": "artificial neural network",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "67e760f1-bcdd-4e84-856c-b5155dc8328d",
+      "name": "British-Canadian professor",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "7bac62bc-a670-495e-a146-9403ddc70fa7",
+      "name": "risks",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "6babf2eb-e36c-4875-a408-9add46a13657",
+      "name": "concerns",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "9100f1ca-54bc-41a1-89e7-7dab95c86966",
+      "name": "Royal Swedish Academy of Sciences",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "34f9ee93-8bdb-4dd9-9581-4392c24c45fe",
+      "name": "competition",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "754ef35a-720b-4985-83a4-5b5f15fbbac0",
+      "name": "Microsoft",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "0d87ce75-edf8-44f3-b5e5-02041fd0b35a",
+      "name": "Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "37ce5c64-c340-4d76-8e44-aeab41fe62b5",
+      "name": "wonderful",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a9a4d117-adb2-4f14-bd8f-4db0cc2006eb",
+      "name": "healthcare",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c09463f2-9416-4055-abba-fd0e285d0adf",
+      "name": "negative consequences",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "d0c1f867-61e7-44b7-82fc-ac977c26a51d",
+      "name": "threat",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "9dda01ed-fb5f-4029-a5a2-2d4fe23817a0",
+      "name": "foundational discoveries and inventions in machine learning with artificial neural networks",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5266e129-19fb-48e8-998b-c6200bacd61f",
+      "name": "Boltzmann machine",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "1f40f1e9-8a2f-4b1f-b47c-07159babc72f",
+      "name": "Colin Clark",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "10950640-8122-45f1-ba7e-16d35d517818",
+      "name": "George Boole",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "92ed22e6-541b-4ffa-9711-5283499f934d",
+      "name": "Mary Everest Boole",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "932b5171-fa94-470a-9d84-389c434d2cd8",
+      "name": "George Everest",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "ee411972-5f67-44ca-9d48-9484b4a7efa5",
+      "name": "Joan Hinton",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "f15e5742-4f32-4306-a5ba-bf7af53ae3a7",
+      "name": "Joanne",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "56ebf5aa-abdd-4776-be75-08f144ed38ea",
+      "name": "Rosalind Zalin",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "05f38209-0f2f-45e9-98a1-4364462b36da",
+      "name": "Jacqueline Ford",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "83938307-f94e-40cc-8bca-dc2026a46380",
+      "name": "LeCun, Y.",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "4a5fe22d-4692-4bbf-8fa9-28be20955e6b",
+      "name": "Bengio, Y.",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c6a71e01-b31d-4b7f-ab79-d3216108a673",
+      "name": "Hinton, G. E.",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "60b9dbd4-750a-4196-8a09-ce544398b21d",
+      "name": "Deep Learning Nature, Vol.",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "7019e756-3b6a-4d28-bb8c-ac68f2579a7f",
+      "name": "Salakhutdinov, R. R.",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "91314a38-5357-4b9a-a0b8-ac8a3cb8969d",
+      "name": "Reducing the dimensionality of data with neural networks",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "2353f652-5747-4c21-9ebc-198081825f23",
+      "name": "Science, Vol.",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "ae827c67-8bf2-4ae2-b1ca-dcdc263fc545",
+      "name": "Toronto, Ontario",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "f8277a0a-fe2e-430d-9712-d91018d9eb5b",
+      "name": "Godfather of A.I.",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "93ae6997-f19b-44a6-bbf4-e406631a4e88",
+      "name": "computer scientist",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "24f7bf48-dff8-4381-9f98-cb4f8ab5226e",
+      "name": "artificial intelligence revolution",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a9372a56-bd7c-41fc-b11f-c32b51513609",
+      "name": "A.I.",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "997fe00e-a178-4000-ad95-ebe5365d1b0d",
+      "name": "Yoshua Bengio",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "3cad4496-e99f-4424-93da-c30db2f39d95",
+      "name": "Yann LeCun",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "dad053f9-aeff-4cf5-8242-26354d5c4986",
+      "name": "Turing Award",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "55d7bdf8-b885-4ffa-b0f9-7daab2496599",
+      "name": "professor emeritus at the University of Toronto",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "908dd45b-a1d2-4c29-99d2-77fa9682e3e4",
+      "name": "worked at Google",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "0c25c66c-1d7a-4434-aed3-3eb75c9451bc",
+      "name": "humanity's extinction",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a199883b-c2ef-4f2c-84ba-7fb8998d478c",
+      "name": "self-preservation behaviors",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "00e792b0-15a6-4155-830d-2b1e5b3394ec",
+      "name": "international collaboration",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "d27d8014-e1fd-4ac3-963c-77b3eeb70168",
+      "name": "development",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "ab1f6c66-58cc-4728-9595-88a7371164eb",
+      "name": "labor market",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5a334498-bfc2-4f73-9ef6-98ea4e152e14",
+      "name": "well-rounded education",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "3c03b3fa-bade-472c-bead-a8a422497018",
+      "name": "Artificial Intelligence",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "0d47f555-c2d4-4691-a4ef-bea51cdcb1d2",
+      "name": "AI",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5bf95f56-d3bc-4720-9c1c-5bfdd853899e",
+      "name": "Hinton's work on neural networks",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "85e728ae-384b-4a0f-8bc4-e233980c442d",
+      "name": "AI revolution",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "175dced8-42c5-46e2-9ff2-5d871867bed4",
+      "name": "ChatGPT",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "fea21a9b-5594-4df9-ad60-02100cf4f4bb",
+      "name": "AI systems modifying their own code and evolving independently of human oversight",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "01f3ff0c-2fc3-478c-a341-c77359ef699c",
+      "name": "AI influencing sectors of society",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "d2bc384f-9f1f-4a69-a99b-f9795a3b2c22",
+      "name": "government intervention",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "72641ab7-e308-4570-9c93-dec801729ce5",
+      "name": "AI for Good Global Summit 2026",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "99065ee5-96ba-4fe2-aa0e-5902d9155168",
+      "name": "challenges",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "c0a782bc-793a-4393-a492-962a5254c789",
+      "name": "summits",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "06025624-1ee0-4b18-b896-a4bcd1106fff",
+      "name": "AI events",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "b93f2f51-5838-4204-ae00-2ca051d76f2f",
+      "name": "AI skills and capacity",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "7c20e83f-a7a3-4421-b3ff-9c26d52264ef",
+      "name": "Impact initiative",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "387587e7-238b-4dd6-a4e0-470f4f97abe3",
+      "name": "AI Skills Coalition",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "12c18c77-87ed-4fa0-8e43-596bb79e307e",
+      "name": "AI courses portfolio",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "3b4a67c3-1b19-4ac4-93fe-ebd1c80c84fa",
+      "name": "Innovate for Impact",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aa0cf41c-d265-4afe-91b3-8f23b0cb0f7f",
+      "name": "Young AI Leaders Community",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "3bb77aed-beda-4c7f-ab98-da4e90d26322",
+      "name": "AI challenges",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "4fa6b72e-f76f-4275-80c6-1f39cafc0179",
+      "name": "competitions",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "5bfafc8c-b753-457a-8ef2-235d57e32f33",
+      "name": "Innovation Factory",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "d23cbb8d-0632-4895-9455-7badcc46c5bb",
+      "name": "ML challenges",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a1c4a203-7a3a-4352-b840-42d8a520ae8a",
+      "name": "Robotics for Good Youth Challenge",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "9287c8ea-6bd4-4550-aa4e-5fbab806ed97",
+      "name": "AI and Space Computing Challenge",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "6d2e62ea-c3e2-4fe0-8250-857ae77dc6d2",
+      "name": "GeoAI Challenge",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "b54d1705-0640-4bcc-87d1-281e4df97f4d",
+      "name": "reports and research papers",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "1990a9d5-94f3-46c0-9f1f-3e8e523a3b50",
+      "name": "AI for Good Impact report",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "18e7c0f4-c203-4986-ac9a-5740e2a7ecdf",
+      "name": "AI ML Challenges report",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "e6533ca9-afa2-4b8b-b047-41caab096b7c",
+      "name": "UN AI Activities report",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "f54b5773-85e3-4fd2-94c1-d5220738a812",
+      "name": "AI Readiness report",
+      "category": "Work",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "516e125b-e844-4e7a-8f5e-c5e60731b8cf",
+      "name": "AI standards",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "cce9f96e-c7be-4b18-b41d-140bb8b6d007",
+      "name": "AI Policy",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "77ca3677-6956-4797-9aa4-e550a9ed66a7",
+      "name": "Reports",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a23633db-1928-42aa-83b7-68bb9bbb382e",
+      "name": "community",
+      "category": "Concept",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a75a53b4-bd90-4182-92f7-95246aa6cef7",
+      "name": "AI for Good Global Summit",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "a155ec67-653c-4ef9-aad9-64d82e757535",
+      "name": "Nicholas Thompson",
+      "category": "Person",
+      "properties": {
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "9e0d99ba-d12d-40bd-adfb-db0111caf634",
+      "name": "Atlantic",
+      "category": "Organization",
+      "properties": {
+        "confidence": 0.8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "b165dbd8-bdc5-4ad9-8485-d031aaf4e3a2",
+      "source": "b8faa1b2-5e3f-41f3-b658-c4cbe8191ef4",
+      "target": "78ee1f49-9bcc-40c7-adae-bf52b2ecd34d",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.5615608096122742,
+        "sentence": "Geoffrey Hinton, the winner of the Nobel Prize in Physics, resigned from his position at Google and warned about the dangers of artificial intelligence for humanity."
+      }
+    },
+    {
+      "id": "4a57ed5d-68e2-4d16-aee0-53a93860c92f",
+      "source": "76b1aefe-cf23-4515-a0ef-4646a1e2c686",
+      "target": "5de99fbe-0d82-41cf-b83b-761325942488",
+      "relationship": "related_context",
+      "properties": {
+        "confidence": 0.7981255054473877,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "5fafa9b6-9785-4218-be86-c96ee61476b6",
+      "source": "5de99fbe-0d82-41cf-b83b-761325942488",
+      "target": "c81c2a4c-ae11-42fa-9f7b-c295031e97db",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9685688018798828,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "6f518baf-9d7b-40e4-98b0-15f84aa0cfae",
+      "source": "1e4d13d3-5b28-4331-b3f1-8437a019e248",
+      "target": "c81c2a4c-ae11-42fa-9f7b-c295031e97db",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9685688018798828,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "125c15ad-7113-4c41-b919-fff39bb71d85",
+      "source": "1e4d13d3-5b28-4331-b3f1-8437a019e248",
+      "target": "5de99fbe-0d82-41cf-b83b-761325942488",
+      "relationship": "co_operate",
+      "properties": {
+        "confidence": 0.8963457942008972,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "8dc67ebb-3263-46ae-b7da-f0edc9e14b01",
+      "source": "c81c2a4c-ae11-42fa-9f7b-c295031e97db",
+      "target": "bbc48c5d-282b-4080-889a-d0af577e8098",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9685688018798828,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "e2f3f964-be5c-44a5-b2bc-845676f1ae93",
+      "source": "76b1aefe-cf23-4515-a0ef-4646a1e2c686",
+      "target": "1e4d13d3-5b28-4331-b3f1-8437a019e248",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.8740732073783875,
+        "sentence": "He is now recognized alongside Albert Einstein, Niels Bohr, and Enrico Fermi in the select group of scientists awarded the Nobel Prize in Physics."
+      }
+    },
+    {
+      "id": "581d259b-9682-4ce0-b5b7-3710482dfe89",
+      "source": "f072deb3-8fd6-4a75-8d97-eec66e079933",
+      "target": "943b1cf3-7a21-4b0e-8305-a0ae7730f413",
+      "relationship": "hyponym_of",
+      "properties": {
+        "confidence": 0.9334114789962769,
+        "sentence": "At 76 years old, the professor emeritus of the University of Toronto (Canada) was awarded the prize along with the professor of Princeton University (United States), John Hopfield, for their 'fundamental discoveries and inventions that enable machine learning with artificial neural networks'."
+      }
+    },
+    {
+      "id": "08b7fa9d-7203-4b43-aee5-87dafae0bb58",
+      "source": "fdb0565e-6ff5-415e-a1f1-f9fed10ee963",
+      "target": "59bfbcf5-8daa-498e-a7c0-6cb8a0811966",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.9078025817871094,
+        "sentence": "At 76 years old, the professor emeritus of the University of Toronto (Canada) was awarded the prize along with the professor of Princeton University (United States), John Hopfield, for their 'fundamental discoveries and inventions that enable machine learning with artificial neural networks'."
+      }
+    },
+    {
+      "id": "d544fcee-6d9e-475e-b17c-720690d81857",
+      "source": "67e760f1-bcdd-4e84-856c-b5155dc8328d",
+      "target": "7bac62bc-a670-495e-a146-9403ddc70fa7",
+      "relationship": "cite",
+      "properties": {
+        "confidence": 0.9985952973365784,
+        "sentence": "However, in recent times, the British-Canadian professor has been warning about the risks that his own technology poses to humanity."
+      }
+    },
+    {
+      "id": "8d11db4e-2953-4d43-a8fd-37b2f984c09f",
+      "source": "10950640-8122-45f1-ba7e-16d35d517818",
+      "target": "92ed22e6-541b-4ffa-9711-5283499f934d",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9998570680618286,
+        "sentence": "He has relatives including Colin Clark (uncle), George Boole (great-great-grandfather), Mary Everest Boole (great-great-grandmother), George Everest (great-great-granduncle), and Joan Hinton (cousin)."
+      }
+    },
+    {
+      "id": "da41cb1b-bce4-49a1-a1c1-c3cbc070ab05",
+      "source": "932b5171-fa94-470a-9d84-389c434d2cd8",
+      "target": "ee411972-5f67-44ca-9d48-9484b4a7efa5",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.9833346009254456,
+        "sentence": "He has relatives including Colin Clark (uncle), George Boole (great-great-grandfather), Mary Everest Boole (great-great-grandmother), George Everest (great-great-granduncle), and Joan Hinton (cousin)."
+      }
+    },
+    {
+      "id": "6af9dfd8-3893-4ef5-a88a-00367c7d7672",
+      "source": "1f40f1e9-8a2f-4b1f-b47c-07159babc72f",
+      "target": "10950640-8122-45f1-ba7e-16d35d517818",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9998570680618286,
+        "sentence": "He has relatives including Colin Clark (uncle), George Boole (great-great-grandfather), Mary Everest Boole (great-great-grandmother), George Everest (great-great-granduncle), and Joan Hinton (cousin)."
+      }
+    },
+    {
+      "id": "3c4935d1-fdb9-4fa7-b1b6-f2c2311c9224",
+      "source": "92ed22e6-541b-4ffa-9711-5283499f934d",
+      "target": "932b5171-fa94-470a-9d84-389c434d2cd8",
+      "relationship": "related_context",
+      "properties": {
+        "confidence": 0.9050775170326233,
+        "sentence": "He has relatives including Colin Clark (uncle), George Boole (great-great-grandfather), Mary Everest Boole (great-great-grandmother), George Everest (great-great-granduncle), and Joan Hinton (cousin)."
+      }
+    },
+    {
+      "id": "1c3f078f-79cb-456e-a485-311798b5844a",
+      "source": "1f40f1e9-8a2f-4b1f-b47c-07159babc72f",
+      "target": "92ed22e6-541b-4ffa-9711-5283499f934d",
+      "relationship": "hyponym_of",
+      "properties": {
+        "confidence": 0.9919135570526123,
+        "sentence": "He has relatives including Colin Clark (uncle), George Boole (great-great-grandfather), Mary Everest Boole (great-great-grandmother), George Everest (great-great-granduncle), and Joan Hinton (cousin)."
+      }
+    },
+    {
+      "id": "f7bb283b-ae31-490b-9772-35e22a9886f7",
+      "source": "56ebf5aa-abdd-4776-be75-08f144ed38ea",
+      "target": "05f38209-0f2f-45e9-98a1-4364462b36da",
+      "relationship": "co_operate",
+      "properties": {
+        "confidence": 0.9994364380836487,
+        "sentence": "Geoffrey Hinton has been married to Joanne, Rosalind Zalin (died 1994), and Jacqueline Ford (married 1997; died 2018)."
+      }
+    },
+    {
+      "id": "e980828c-8c0c-4f08-82b6-53fa9cbf4a92",
+      "source": "f15e5742-4f32-4306-a5ba-bf7af53ae3a7",
+      "target": "05f38209-0f2f-45e9-98a1-4364462b36da",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9998666048049927,
+        "sentence": "Geoffrey Hinton has been married to Joanne, Rosalind Zalin (died 1994), and Jacqueline Ford (married 1997; died 2018)."
+      }
+    },
+    {
+      "id": "3f214ffe-7a62-484e-9781-226571efc4b3",
+      "source": "f15e5742-4f32-4306-a5ba-bf7af53ae3a7",
+      "target": "56ebf5aa-abdd-4776-be75-08f144ed38ea",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9998666048049927,
+        "sentence": "Geoffrey Hinton has been married to Joanne, Rosalind Zalin (died 1994), and Jacqueline Ford (married 1997; died 2018)."
+      }
+    },
+    {
+      "id": "dfd60bd2-c217-41dc-b3d1-9fdc4fb7bbfa",
+      "source": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "target": "56ebf5aa-abdd-4776-be75-08f144ed38ea",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9999781847000122,
+        "sentence": "Geoffrey Hinton has been married to Joanne, Rosalind Zalin (died 1994), and Jacqueline Ford (married 1997; died 2018)."
+      }
+    },
+    {
+      "id": "dc7f5a50-d28d-48a4-9774-f4a3bb834f72",
+      "source": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "target": "f15e5742-4f32-4306-a5ba-bf7af53ae3a7",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.9999781847000122,
+        "sentence": "Geoffrey Hinton has been married to Joanne, Rosalind Zalin (died 1994), and Jacqueline Ford (married 1997; died 2018)."
+      }
+    },
+    {
+      "id": "559a3a85-fc21-4d16-8fee-f2795538224a",
+      "source": "83938307-f94e-40cc-8bca-dc2026a46380",
+      "target": "4a5fe22d-4692-4bbf-8fa9-28be20955e6b",
+      "relationship": "affiliate_with",
+      "properties": {
+        "confidence": 0.6614432334899902,
+        "sentence": "LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol."
+      }
+    },
+    {
+      "id": "8179775c-66d5-4235-bbaa-450c3970eb00",
+      "source": "c6a71e01-b31d-4b7f-ab79-d3216108a673",
+      "target": "60b9dbd4-750a-4196-8a09-ce544398b21d",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.8386055827140808,
+        "sentence": "LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol."
+      }
+    },
+    {
+      "id": "589d4c28-f671-43ba-bf16-a05db43edf1f",
+      "source": "83938307-f94e-40cc-8bca-dc2026a46380",
+      "target": "c6a71e01-b31d-4b7f-ab79-d3216108a673",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.8741286396980286,
+        "sentence": "LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol."
+      }
+    },
+    {
+      "id": "990ca269-4f8d-45b7-a183-80b6051e9ff1",
+      "source": "4a5fe22d-4692-4bbf-8fa9-28be20955e6b",
+      "target": "60b9dbd4-750a-4196-8a09-ce544398b21d",
+      "relationship": "related_context",
+      "properties": {
+        "confidence": 0.9941522479057312,
+        "sentence": "LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol."
+      }
+    },
+    {
+      "id": "4fd033ad-0ce1-4f62-8e10-c830c01096bb",
+      "source": "83938307-f94e-40cc-8bca-dc2026a46380",
+      "target": "60b9dbd4-750a-4196-8a09-ce544398b21d",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.6967087984085083,
+        "sentence": "LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol."
+      }
+    },
+    {
+      "id": "bc72021b-0f7a-4c56-b7a6-5df437aaec68",
+      "source": "4a5fe22d-4692-4bbf-8fa9-28be20955e6b",
+      "target": "c6a71e01-b31d-4b7f-ab79-d3216108a673",
+      "relationship": "affiliate_with",
+      "properties": {
+        "confidence": 0.9462562203407288,
+        "sentence": "LeCun, Y., Bengio, Y., and Hinton, G. E. (2015) Deep Learning Nature, Vol."
+      }
+    },
+    {
+      "id": "cb45947e-cce1-4690-b3ea-07062a1301eb",
+      "source": "7019e756-3b6a-4d28-bb8c-ac68f2579a7f",
+      "target": "91314a38-5357-4b9a-a0b8-ac8a3cb8969d",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.7421358823776245,
+        "sentence": "Hinton, G. E. and Salakhutdinov, R. R. (2006) Reducing the dimensionality of data with neural networks."
+      }
+    },
+    {
+      "id": "55836815-e979-4a50-8b5f-e095ad452477",
+      "source": "c6a71e01-b31d-4b7f-ab79-d3216108a673",
+      "target": "7019e756-3b6a-4d28-bb8c-ac68f2579a7f",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.955471932888031,
+        "sentence": "Hinton, G. E. and Salakhutdinov, R. R. (2006) Reducing the dimensionality of data with neural networks."
+      }
+    },
+    {
+      "id": "743a4671-3619-4a52-b7d1-f80d05baabb6",
+      "source": "c6a71e01-b31d-4b7f-ab79-d3216108a673",
+      "target": "91314a38-5357-4b9a-a0b8-ac8a3cb8969d",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.955471932888031,
+        "sentence": "Hinton, G. E. and Salakhutdinov, R. R. (2006) Reducing the dimensionality of data with neural networks."
+      }
+    },
+    {
+      "id": "d47cce7b-d1e9-4183-9c54-7f578fe50f50",
+      "source": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "target": "f8277a0a-fe2e-430d-9712-d91018d9eb5b",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.5300144553184509,
+        "sentence": "Geoffrey Hinton, known as the 'Godfather of A.I."
+      }
+    },
+    {
+      "id": "4c669a7f-3237-4fc5-86f3-a27cc3902ba9",
+      "source": "0d87ce75-edf8-44f3-b5e5-02041fd0b35a",
+      "target": "3cad4496-e99f-4424-93da-c30db2f39d95",
+      "relationship": "co_operate",
+      "properties": {
+        "confidence": 0.9999079704284668,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "3677a13a-12cd-4dd0-999f-3547dce187d5",
+      "source": "0d87ce75-edf8-44f3-b5e5-02041fd0b35a",
+      "target": "997fe00e-a178-4000-ad95-ebe5365d1b0d",
+      "relationship": "affiliate_with",
+      "properties": {
+        "confidence": 0.5915816426277161,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "4309a466-82ff-4c9c-929c-81f8dd29019a",
+      "source": "997fe00e-a178-4000-ad95-ebe5365d1b0d",
+      "target": "3cad4496-e99f-4424-93da-c30db2f39d95",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.9813931584358215,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "1ca2288f-52a6-40cc-9c70-a1f6e740da98",
+      "source": "3cad4496-e99f-4424-93da-c30db2f39d95",
+      "target": "dad053f9-aeff-4cf5-8242-26354d5c4986",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.995964527130127,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "917ec0a4-3246-4dc7-8184-48a1281fce0d",
+      "source": "997fe00e-a178-4000-ad95-ebe5365d1b0d",
+      "target": "dad053f9-aeff-4cf5-8242-26354d5c4986",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.9813932776451111,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "6963b48d-76cb-4e19-a96a-71751600773d",
+      "source": "3cad4496-e99f-4424-93da-c30db2f39d95",
+      "target": "bbc48c5d-282b-4080-889a-d0af577e8098",
+      "relationship": "cite",
+      "properties": {
+        "confidence": 0.7612988948822021,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "786fcee7-66bf-4372-8fba-a1f899eea0ca",
+      "source": "dad053f9-aeff-4cf5-8242-26354d5c4986",
+      "target": "bbc48c5d-282b-4080-889a-d0af577e8098",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.9658128619194031,
+        "sentence": "Hinton, along with Yoshua Bengio and Yann LeCun, received the Turing Award in 2018 and the Nobel Prize in Physics in 2024."
+      }
+    },
+    {
+      "id": "8bbfe53b-d801-437e-ad9e-3f1602cfb72e",
+      "source": "76b1aefe-cf23-4515-a0ef-4646a1e2c686",
+      "target": "b8faa1b2-5e3f-41f3-b658-c4cbe8191ef4",
+      "relationship": "co_operate",
+      "properties": {
+        "confidence": 0.946492075920105,
+        "sentence": "He retired from Google earlier this year and emphasized the need for urgent collective action by governments, companies, and developers to ensure AI evolves safely and ethically."
+      }
+    },
+    {
+      "id": "0942765b-7ae6-4229-a4f9-a220da20b465",
+      "source": "5bf95f56-d3bc-4720-9c1c-5bfdd853899e",
+      "target": "85e728ae-384b-4a0f-8bc4-e233980c442d",
+      "relationship": "publish_in",
+      "properties": {
+        "confidence": 0.9835214614868164,
+        "sentence": "Hinton's work on neural networks laid the groundwork for today's AI revolution, and he sees AI as both a tool for progress and a potential existential threat."
+      }
+    },
+    {
+      "id": "62b5a223-6a9f-40e1-b181-70da07d81cdb",
+      "source": "0d87ce75-edf8-44f3-b5e5-02041fd0b35a",
+      "target": "fea21a9b-5594-4df9-ad60-02100cf4f4bb",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.9975712895393372,
+        "sentence": "Hinton is concerned about AI systems modifying their own code and evolving independently of human oversight."
+      }
+    },
+    {
+      "id": "c92e0cb0-9e55-433b-9e62-f79b1472462e",
+      "source": "0d87ce75-edf8-44f3-b5e5-02041fd0b35a",
+      "target": "85e728ae-384b-4a0f-8bc4-e233980c442d",
+      "relationship": "hyponym_of",
+      "properties": {
+        "confidence": 0.9881226420402527,
+        "sentence": "Despite his anxiety over the future, Hinton has no regrets about helping to spark the AI revolution and believes the technology holds massive potential, especially in medicine."
+      }
+    },
+    {
+      "id": "d1e26db7-d7b6-4bbb-88b1-e08604b3e670",
+      "source": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "target": "72641ab7-e308-4570-9c93-dec801729ce5",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.5062580108642578,
+        "sentence": "Geoffrey Hinton is a speaker at the AI for Good Global Summit 2026."
+      }
+    },
+    {
+      "id": "a1c5c89d-a256-4dec-8f37-5a8605595e76",
+      "source": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "target": "c0a782bc-793a-4393-a492-962a5254c789",
+      "relationship": "co_operate",
+      "properties": {
+        "confidence": 0.9998458623886108,
+        "sentence": "Geoffrey Hinton has participated in past summits including 2025, 2024, 2023, 2019, and 2018."
+      }
+    },
+    {
+      "id": "31dcc385-f7ee-4f59-b26b-1c70e09d6061",
+      "source": "b93f2f51-5838-4204-ae00-2ca051d76f2f",
+      "target": "7c20e83f-a7a3-4421-b3ff-9c26d52264ef",
+      "relationship": "educated_at",
+      "properties": {
+        "confidence": 0.8524344563484192,
+        "sentence": "Geoffrey Hinton is also connected to AI skills and capacity, including the Impact initiative, AI Skills Coalition, AI courses portfolio, Innovate for Impact, and Young AI Leaders Community."
+      }
+    },
+    {
+      "id": "bebebb69-f167-4a05-bdf6-f496f612ed13",
+      "source": "0b9fccec-164e-44da-bf47-18188c38e15a",
+      "target": "b93f2f51-5838-4204-ae00-2ca051d76f2f",
+      "relationship": "author_of",
+      "properties": {
+        "confidence": 0.5288227200508118,
+        "sentence": "Geoffrey Hinton is also connected to AI skills and capacity, including the Impact initiative, AI Skills Coalition, AI courses portfolio, Innovate for Impact, and Young AI Leaders Community."
+      }
+    },
+    {
+      "id": "22de8698-3175-4ed5-913a-231e58b59e00",
+      "source": "b93f2f51-5838-4204-ae00-2ca051d76f2f",
+      "target": "387587e7-238b-4dd6-a4e0-470f4f97abe3",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.9867112040519714,
+        "sentence": "Geoffrey Hinton is also connected to AI skills and capacity, including the Impact initiative, AI Skills Coalition, AI courses portfolio, Innovate for Impact, and Young AI Leaders Community."
+      }
+    },
+    {
+      "id": "4ace0ab7-1f81-404f-87bb-7599e83af7b6",
+      "source": "7c20e83f-a7a3-4421-b3ff-9c26d52264ef",
+      "target": "387587e7-238b-4dd6-a4e0-470f4f97abe3",
+      "relationship": "advise",
+      "properties": {
+        "confidence": 0.9961825013160706,
+        "sentence": "Geoffrey Hinton is also connected to AI skills and capacity, including the Impact initiative, AI Skills Coalition, AI courses portfolio, Innovate for Impact, and Young AI Leaders Community."
+      }
+    },
+    {
+      "id": "f6dfe3f7-b2df-486d-8ab0-707b8dd231d1",
+      "source": "7c20e83f-a7a3-4421-b3ff-9c26d52264ef",
+      "target": "12c18c77-87ed-4fa0-8e43-596bb79e307e",
+      "relationship": "cite",
+      "properties": {
+        "confidence": 0.7310585379600525,
+        "sentence": "Geoffrey Hinton is also connected to AI skills and capacity, including the Impact initiative, AI Skills Coalition, AI courses portfolio, Innovate for Impact, and Young AI Leaders Community."
+      }
+    },
+    {
+      "id": "042c51ad-d720-48e2-a19e-b0e976adfb85",
+      "source": "a155ec67-653c-4ef9-aad9-64d82e757535",
+      "target": "9e0d99ba-d12d-40bd-adfb-db0111caf634",
+      "relationship": "related_to",
+      "properties": {
+        "confidence": 0.9944698810577393,
+        "sentence": "He was interviewed by Nicholas Thompson, CEO of the Atlantic."
+      }
+    }
+  ]
+}

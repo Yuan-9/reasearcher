@@ -1,0 +1,11 @@
+{
+  "id": "402e83ad-f870-4cdf-bf23-eb7f4403fb14",
+  "type": "从文本构建",
+  "input": "1",
+  "status": "已完成",
+  "created_at": "2026-01-08T12:21:12.405076",
+  "graph_id": "f4e42e22-8320-4adf-9568-db3336c7e7b6",
+  "params": {},
+  "processing_time": 0.11132335662841797,
+  "error_message": null
+}

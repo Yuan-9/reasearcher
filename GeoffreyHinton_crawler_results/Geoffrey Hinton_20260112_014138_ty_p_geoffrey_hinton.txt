@@ -1,0 +1,5 @@
+Source: https://www.persuasion.community/p/geoffrey-hinton
+Processed: 2026-01-12T01:41:38.487605
+Total Time: 29.53s
+--------------------------------------------------
+Geoffrey Hinton, known as the 'godfather of AI,' is a cognitive psychologist and computer scientist. He was awarded the 2024 Nobel Prize in Physics with John Hopfield. Hinton and Yascha Mounk discuss neuroscience's impact on AI, human and machine learning, and the risks of AI. Hinton explains the evolution of AI, from logic-based approaches to neural networks, emphasizing the importance of perception and motor control. He discusses the limitations of symbolic AI and the role of intuition in human thinking. Hinton also explains the concept of backpropagation in neural networks and its role in learning. He discusses the importance of data and computing power in AI development and the potential of self-supervised learning.

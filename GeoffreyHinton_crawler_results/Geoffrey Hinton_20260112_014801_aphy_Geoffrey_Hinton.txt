@@ -1,0 +1,5 @@
+Source: https://handwiki.org/wiki/Biography:Geoffrey_Hinton
+Processed: 2026-01-12T01:48:01.718550
+Total Time: 31.76s
+--------------------------------------------------
+Geoffrey Hinton is known for his work on applications of backpropagation, Boltzmann machine, restricted Boltzmann machine, deep learning, deep belief network, knowledge distillation (Dark knowledge), capsule neural networks, mixture of experts, product of experts, time delay neural network, t-SNE, and AlexNet. He has been associated with the spouse(s) Joanne, Rosalind Zalin (died 1994), and Jacqueline Ford (married 1997; died 2018). Hinton has affiliations with the University of Toronto, Google, Carnegie Mellon University, University College London, and the University of California, San Diego.
